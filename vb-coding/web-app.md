@@ -64,7 +64,8 @@
 | [TDesign](https://tdesign.tencent.com/) | 企业后台、业务系统 |
 | [Ant Design](https://ant.design/) | React 企业级后台 |
 | [shadcn/ui](https://ui.shadcn.com/) | React 定制化界面、SaaS |
-| [HeroUI](https://www.heroui.com/) | React 现代化界面 |
+| [HeroUI](https://heroui.com/) | React / React Native 现代化界面；开源组件 + Pro 模板与 AI 工具 |
+| [coss ui](https://coss.com/ui) | React 无障碍组件（Base UI + Tailwind）；源码可拷进项目，面向开发者与 AI |
 | [Tailwind CSS](https://tailwindcss.com/) | 自定义页面样式 |
 | [assistant-ui](https://www.assistant-ui.com/) | AI 对话界面，不是通用后台组件库 |
 
@@ -72,10 +73,17 @@
 
 - Vue 管理后台：Vue 3 + Vite + TypeScript + Element Plus。
 - React 管理后台：React + Vite + TypeScript + Ant Design。
-- React SaaS：Next.js + shadcn/ui。
-- AI 对话产品：Next.js + assistant-ui。
+- React SaaS：Next.js + shadcn/ui、[HeroUI](https://heroui.com/) 或 [coss ui](https://coss.com/ui)。
+- React 现代化界面 / 跨端一致：Vite 或 Next.js + HeroUI（Web 与 React Native 可共用主题）。
+- 要可拷贝源码、偏 AI 友好的 React 组件：coss ui（Cal.com 同款体系）。
+- AI 对话产品：Next.js + assistant-ui；coss ui 也提供 Composer 等聊天相关组件。
 
-一个项目尽量只使用一套 UI 组件体系，不要混装多个组件库。
+一个项目尽量只使用一套 UI 组件体系，不要混装多个组件库。HeroUI、coss ui 官网都提供面向 Cursor / Claude Code / Codex 的接入说明，适合让 AI 按官方文档初始化。
+
+定组件库之后、动手画页面之前，可以先逛这些参考：
+
+- [Kombai Gallery](https://kombai.com/gallery/web/)：免费 UI 灵感库，收录 20,000+ 网页与移动端界面示例，支持浏览和预览；选定参考后点 **Use in other agents**，即可把设计参考交给 Kombai 或其他编码代理（Cursor、Claude Code、Codex 等）。
+- [LearnUI](https://learnui.qiaomu.ai/)：UI 视觉词典。看到元素，学会它的真名，然后更精准地指挥 AI 编程。
 
 ## 4. 全栈框架与后端
 
@@ -147,6 +155,7 @@ TypeScript 项目还可以使用 [Drizzle ORM](https://orm.drizzle.team/) 或 [P
 | [assistant-ui](https://www.assistant-ui.com/) | AI 对话界面组件 |
 | [Vercel AI SDK](https://ai-sdk.dev/) | 模型调用、流式输出、工具调用 |
 | [AI Elements](https://ai-sdk.dev/elements) | AI 应用 UI 组件 |
+| [json-render](https://json-render.dev/) | Generative UI：按组件目录约束生成 JSON 并流式渲染 |
 | [LangGraph](https://www.langchain.com/langgraph) | 有状态 Agent 工作流 |
 
 典型结构：
@@ -359,7 +368,7 @@ https://example.com/llms.txt
 
 - [VitePress](https://vitepress.dev/) · [Astro](https://astro.build/) · [Hugo](https://gohugo.io/)
 - [Vue](https://vuejs.org/) · [React](https://react.dev/) · [Next.js](https://nextjs.org/) · [Nuxt](https://nuxt.com/)
-- [Element Plus](https://element-plus.org/) · [Ant Design](https://ant.design/) · [shadcn/ui](https://ui.shadcn.com/)
+- [Element Plus](https://element-plus.org/) · [Ant Design](https://ant.design/) · [shadcn/ui](https://ui.shadcn.com/) · [HeroUI](https://heroui.com/) · [coss ui](https://coss.com/ui) · [Kombai Gallery](https://kombai.com/gallery/web/) · [LearnUI](https://learnui.qiaomu.ai/)
 - [Hono](https://hono.dev/) · [NestJS](https://nestjs.com/) · [Supabase](https://supabase.com/)
-- [assistant-ui](https://www.assistant-ui.com/) · [Vercel AI SDK](https://ai-sdk.dev/) · [LangGraph](https://www.langchain.com/langgraph)
+- [assistant-ui](https://www.assistant-ui.com/) · [Vercel AI SDK](https://ai-sdk.dev/) · [json-render](https://json-render.dev/) · [LangGraph](https://www.langchain.com/langgraph)
 - [llms.txt](https://llmstxt.org/) · [开工准备](./prep.md)

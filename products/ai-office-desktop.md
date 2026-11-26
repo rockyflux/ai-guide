@@ -38,7 +38,7 @@ aside: false
 
 ## 选型建议
 
-1. **综合办公**：WorkBuddy、百度搭子 DuMate — 体量最大、场景覆盖广。
+1. **综合办公**：WorkBuddy、百度搭子 DuMate — 体量最大、场景覆盖广。WorkBuddy 可用社区增强 [WorkDaddy](https://workdaddy.dev/)（多账号保会话、主题、自动化；详见 [WorkBuddy 与豆包工作](/scenarios/workbuddy-doubao-work.html)）。
 2. **高速增长、飞书生态**：豆包工作 — 深度打通飞书消息 / 文档 / 知识库，可执行定时任务与电脑、浏览器操作。
 3. **自定义工作流**：扣子、Trae — 适合个性化与创新型需求（注意近期体量波动）。
 4. **企业 / 钉钉与文档交付**：千问办公、Qoder、悟空 — 内部协作与专业文档；入口可参考 [qwenwork.cn](https://qwenwork.cn)。

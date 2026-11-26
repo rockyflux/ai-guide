@@ -70,6 +70,7 @@
 | **ToAPIs** | 登录后见价，按量 | 文本、图像、视频多模型接入 | https://toapis.com/ |
 | **APIKEY.FUN** | 登录后见价，按量 | 适配 Claude Code、Codex 的多模型网关 | https://apikey.fun/ |
 | **CodexAPIs** | 登录后见价，CDK 充值兑换 | 可查模型价格，偏 Codex 和 Coding | https://codexapis.com/ |
+| **NewCodex** | 按量，宣称约 1 元换 1 美元额度；Codex 可低至约 0.06 倍率 | New API 架构，偏 Codex / Claude Coding 按量中转 | https://newcodex.cn/ |
 | **合租巴士** | 登录后见价，宣传低倍率，可开票 | 偏 Claude Code、Codex 的按量中转 | https://hezubus.cc/ |
 | **ooioo** | 登录后见价 | Coding Agent 接入，兼容 OpenAI、Anthropic | https://ooioo.work/ |
 | **嘀嘀嘀 AI** | 登录后见价 | New API 架构多模型网关 | https://dddai.dev/ |

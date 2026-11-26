@@ -161,13 +161,13 @@ winget install JesseDuffield.lazygit
 **VS Code** 仍是主流编辑器，也是不少 AI 编程工具的常见宿主环境：Cursor 基于 VS Code 衍生；Claude Code 等则以终端 CLI 为主，并另有 VS Code 扩展。建议优先装好 VS Code（或 Cursor），再按需接 CLI / 扩展。
 
 - 官网：[code.visualstudio.com](https://code.visualstudio.com/)
-- 可选：JetBrains IDE、Vim/Neovim、[Zed](https://zed.dev/) | [Zed-ZH](https://github.com/x6nux/zed-globalization/releases) 等
+- 可选：JetBrains IDE、Vim/Neovim、[Zed](https://zed.dev/) | [Zed-ZH](https://github.com/x6nux-oss/zed-globalization) 等
 
 ### 2. Markdown
 
 个人知识库与笔记工具，适合整理 AI 编程笔记、提示词和项目文档。
 
-- 笔记：[Obsidian](https://obsidian.md/)、[Markpad](https://markpad.sftwr.dev/)、[Moraya](https://moraya.app/zh/)、[HorseMD](https://horsemd.yangsir.net/)
+- 笔记：[Obsidian](https://obsidian.md/)、[Markpad](https://markpad.sftwr.dev/)、[Moraya](https://moraya.app/zh/)、[HorseMD](https://horsemd.yangsir.net/) 、[Textus](https://textus.md/)
 - 文档排版：[Quarkdown](https://quarkdown.com/)（Markdown 超集，可输出分页文档、笔记站点、文档站与幻灯片）
 
 ### 3. 网络与代理
@@ -175,7 +175,7 @@ winget install JesseDuffield.lazygit
 使用Google或ChatGPT等需要科学上网工具。
 
 - 客户端 [Clash Verge](https://www.clashverge.dev/install.html) 、 [Clash Party](https://clashparty.org/)、[FlClash](https://flclash.cc/download.html)、[覆写脚本](https://github.com/dahaha-365/YaNet/tree/main/Mihomo)、[订阅转换](https://github.com/SubBoost/subboost)
-- [NoMoreWalls 免费公开节点](https://github.com/peasoft/NoMoreWalls) 、[低价机场推荐](https://github.com/DiningFactory/panda-vpn-pro) 、 [便宜好用评测](https://www.ermao.net/posts/vpn/)、 [最优的科学上网方案](https://github.com/githubvpn007/v2rayNvpn)
+- [NoMoreWalls 免费公开节点](https://github.com/peasoft/NoMoreWalls) 、[低价机场推荐](https://github.com/DiningFactory/panda-vpn-pro) 、 [便宜好用评测](https://www.ermao.net/posts/vpn/)、 [最优的科学上网方案](https://github.com/githubvpn007/v2rayNvpn)、[翻墙应用商店](https://huarun.win/)
 
 国内不少网站也会拦截代理流量。想同时访问国内外站点，把对应域名加进直连白名单即可。以 Clash Verge 为例：配置目录 → `profiles/Script.js`（全局脚本）→ `customRules.direct.domainSuffix` 写入域名 → 重启软件。
 
@@ -211,7 +211,4 @@ ChatGPT 普号 / Free 号注册门槛高，也可考虑第三方成品账号；�
 、[Cloudflare 临时邮件](https://mail.awsl.uk/)
 - 指纹浏览器： [ixBrowser](https://ixbrowser.com/zh)、 [adspower](https://www.adspower.net/download/)
 - 信用卡 / 支付： Bybit、Fiat24、Roogoo、[goofish](https://www.goofish.com/search?q=虚拟卡) 等
-- 短信接收： [火狐狸接码平台](https://web.firefox.fun/) 
-、 [HeroSMS](https://hero-sms.com/cn) 
-、 [5SIM](https://5sim.net/zh) 
-、 [国内免费接码平台推荐](https://topstip.com/nice-patchwork-platform/)
+- 短信接收： [HeroSMS](https://hero-sms.com/cn)、 [5SIM](https://5sim.net/zh)、 [国内免费接码平台推荐](https://topstip.com/nice-patchwork-platform/)
