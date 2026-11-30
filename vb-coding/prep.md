@@ -32,7 +32,7 @@
 - [VPS Picks](https://vps.appsail.dev/?sort=testip&dir=asc)：按测试 IP 延迟排序，可筛 CN2 / 香港 / 运营商
 - [VPStarter 家宽测速榜](https://vpstarter.com/rankings/)：大陆家庭宽带实测（含晚高峰），看下行与稳定度
 
-商家示例：[DMIT](https://dmit.io/)（香港 / 洛杉矶 / 东京等，常见 CN2 GIA 档）。重要业务还要看清带宽、防御与售后；内容仍须守法，免备案不等于没有法规约束。
+商家示例：[DMIT](https://dmit.io/)（香港 / 洛杉矶 / 东京等，常见 CN2 GIA 档；可参考 [VPSOso 的 DMIT 页面](https://vpsoso.com/vps/dmit)）。重要业务还要看清带宽、防御与售后；内容仍须守法，免备案不等于没有法规约束。
 
 ### 海外：免备案，延迟另算
 
@@ -118,7 +118,7 @@ Vercel、Cloudflare、美欧免费 VPS 等一般免备案，适合原型、个�
 | [AWS Free Tier](https://aws.amazon.com/free/) | 限期试用 | 约 12 个月 micro，到期转付费 |
 | [Azure 免费账户](https://azure.microsoft.com/zh-cn/free/) | 限期试用 | 新客额度，到期转付费 |
 | [香港 CN2 等优化线路](https://vps.appsail.dev/?sort=testip&dir=asc) | 付费、免备案 | 大陆延迟通常好于美欧；用 Picks / [家宽榜](https://vpstarter.com/rankings/) 对照后再买 |
-| [DMIT](https://dmit.io/) | 付费、免备案 | CN2 GIA 等优化线路，香港 / 美西 / 东京等机房；价位偏高端 |
+| [DMIT](https://dmit.io/)（[VPSOso](https://vpsoso.com/vps/dmit)） | 付费、免备案 | CN2 GIA 等优化线路，香港 / 美西 / 东京等机房；价位偏高端 |
 | [腾讯云轻量](https://cloud.tencent.com/product/lighthouse) | 国内试用 | 活动套餐；挂域名做站需备案 |
 | [阿里云轻量](https://www.aliyun.com/product/swas) | 国内试用 | 同上，常用于备案站 |
 | [华为云 Flexus L](https://www.huaweicloud.com/intl/zh-cn/product/flexus-l.html) | 国内试用 | 免费专区活动，以官网为准 |

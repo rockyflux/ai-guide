@@ -4,14 +4,14 @@
 
 ## 选型一览
 
-| 方案 | 语言 | UI | 跨平台 | 适合谁 |
-| --- | --- | --- | --- | --- |
-| [MyGo](https://github.com/egoist/mygo) | Go | WebView **或** 自绘原生 | Win / macOS / Linux（主张 `CGO_ENABLED=0`） | Go 小工具、要原生感 / 极小体积；接受 0.x |
-| [Wails 3](https://wails.io/) | Go | 系统 WebView + 任意前端 | 三端（mac/Linux 常要 cgo） | Go 后端 + 已会 Vue/React |
-| [Tauri](https://tauri.app/) | Rust | 系统 WebView | 桌面成熟；有移动端路线 | 要跨平台、安全边界、长期插件生态 |
-| [GPUI Kit](https://gpui-kit.com/zh-CN/) | Rust | GPUI 原生自绘（非 WebView） | macOS / Windows / Linux（另有 WASM） | 全 Rust 桌面、信息密集型高性能 UI |
-| [WPF](https://learn.microsoft.com/dotnet/desktop/wpf/) | C# / .NET | XAML 原生 | **仅 Windows** | 企业工具、复杂表单、系统级体验 |
-| [Textual](https://textual.textualize.io/) | Python | 终端 TUI（也可跑在浏览器） | Win / macOS / Linux；可经 SSH 远程 | Python 工具、运维面板、CLI 增强交互 |
+| 方案                                                     | 语言        | UI                   | 跨平台                              | 适合谁                                     |                           |
+| ------------------------------------------------------ | --------- | -------------------- | -------------------------------- | --------------------------------------- | ------------------------- |
+| [MyGo](https://github.com/egoist/mygo)                 |           | 转到                   | WebView **或** 自绘原生               | Win / macOS / Linux（主张 `CGO_ENABLED=0`） | Go 小工具、要原生感 / 极小体积；接受 0.x |
+| [Wails 3](https://wails.io/)                           | 转到        | 系统 WebView + 任意前端    | 三端（mac/Linux 常要 cgo）             | Go 后端 + 已会 Vue/React                    |                           |
+| [Tauri](https://tauri.app/)                            | Rust      | 系统 WebView           | 桌面成熟；有移动端路线                      | 要跨平台、安全边界、长期插件生态                        |                           |
+| [GPUI Kit](https://gpui-kit.com/zh-CN/)                | Rust      | GPUI 原生自绘（非 WebView） | macOS / Windows / Linux（另有 WASM） | 全 Rust 桌面、信息密集型高性能 UI                   |                           |
+| [WPF](https://learn.microsoft.com/dotnet/desktop/wpf/) | C# / .NET | XAML 原生              | **仅 Windows**                    | 企业工具、复杂表单、系统级体验                         |                           |
+| [Textual](https://textual.textualize.io/)              | Python    | 终端 TUI（也可跑在浏览器）      | Win / macOS / Linux；可经 SSH 远程    | Python 工具、运维面板、CLI 增强交互                 |                           |
 
 **GPUI Kit vs Tauri**：GPUI Kit 用 Rust 写整个桌面界面；Tauri 用 Web 技术写界面，用 Rust 处理系统能力。
 

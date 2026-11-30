@@ -66,6 +66,7 @@
 | [shadcn/ui](https://ui.shadcn.com/) | React 定制化界面、SaaS |
 | [HeroUI](https://heroui.com/) | React / React Native 现代化界面；开源组件 + Pro 模板与 AI 工具 |
 | [coss ui](https://coss.com/ui) | React 无障碍组件（Base UI + Tailwind）；源码可拷进项目，面向开发者与 AI |
+| [daisyUI](https://daisyui.com/) | Tailwind 语义化组件（纯 CSS、框架无关）；主题多，适合快速出界面 |
 | [Tailwind CSS](https://tailwindcss.com/) | 自定义页面样式 |
 | [assistant-ui](https://www.assistant-ui.com/) | AI 对话界面，不是通用后台组件库 |
 
@@ -76,14 +77,24 @@
 - React SaaS：Next.js + shadcn/ui、[HeroUI](https://heroui.com/) 或 [coss ui](https://coss.com/ui)。
 - React 现代化界面 / 跨端一致：Vite 或 Next.js + HeroUI（Web 与 React Native 可共用主题）。
 - 要可拷贝源码、偏 AI 友好的 React 组件：coss ui（Cal.com 同款体系）。
+- Tailwind 快速出页面 / 跨框架（Vue、React、Svelte、静态站等）：Tailwind CSS + [daisyUI](https://daisyui.com/)。
 - AI 对话产品：Next.js + assistant-ui；coss ui 也提供 Composer 等聊天相关组件。
 
-一个项目尽量只使用一套 UI 组件体系，不要混装多个组件库。HeroUI、coss ui 官网都提供面向 Cursor / Claude Code / Codex 的接入说明，适合让 AI 按官方文档初始化。
+一个项目尽量只使用一套 UI 组件体系，不要混装多个组件库。HeroUI、coss ui、daisyUI 官网都提供面向 Cursor / Claude Code / Codex 的接入说明，适合让 AI 按官方文档初始化。用 daisyUI 时，可先装官方 Skill（`npx skills add saadeghi/daisyui`），说明见 [daisyUI Skill](https://daisyui.com/docs/skill/)；需要按需拉文档、省 token 时再配官方 MCP。
 
 定组件库之后、动手画页面之前，可以先逛这些参考：
 
 - [Kombai Gallery](https://kombai.com/gallery/web/)：免费 UI 灵感库，收录 20,000+ 网页与移动端界面示例，支持浏览和预览；选定参考后点 **Use in other agents**，即可把设计参考交给 Kombai 或其他编码代理（Cursor、Claude Code、Codex 等）。
 - [LearnUI](https://learnui.qiaomu.ai/)：UI 视觉词典。看到元素，学会它的真名，然后更精准地指挥 AI 编程。
+- [BoardUI](https://www.boardui.com/zh-hans)：React 设计系统（仪表盘 / Agent 界面组件与模板），可用 MCP 让编码代理浏览并安装源码。
+- [Libraries.dev](https://libraries.dev)：面向 next-gen UI 的动效库与模型（Beam、Orb 等），可复制提示词给 Cursor / Claude Code / Codex 一键接入。
+- [beUI Pro](https://pro.beui.dev)：React / React Native 动画区块、页面与模板，源码可装进项目后改写上线。
+- [Arc UI](https://uiarc.dev)：带动效的 React 组件与区块，兼容 shadcn CLI；文档可直接交给 AI 工具按页实现。
+- [Bencho](https://bencho.dev)：交互式 React 微交互与动效组件库，适合给 Agent 参考后落到项目里。
+- [affectUI](https://affectui.com)：面向 AI 产品的 React 组件、屏幕与区块（shadcn CLI / MCP），偏 Agent 工作台与 SaaS。
+- [Kobra](https://kobra.systems)：React 动效组件库（含 Generative UI、Agent 对话与表单控件等）。
+- [Watermelon UI](https://ui.watermelon.sh)：开源 React 组件、动效、区块、仪表盘与完整模板，带预览与文档。
+- [UI Stacks](https://uistacks.dev/)：面向 AI Agent 的 React 动效组件、区块与模板（聊天 / Agent / 仪表盘等），可用 shadcn CLI 安装，也可把提示词交给 Cursor / Claude Code / Codex。
 
 ## 4. 全栈框架与后端
 
@@ -156,7 +167,10 @@ TypeScript 项目还可以使用 [Drizzle ORM](https://orm.drizzle.team/) 或 [P
 | [Vercel AI SDK](https://ai-sdk.dev/) | 模型调用、流式输出、工具调用 |
 | [AI Elements](https://ai-sdk.dev/elements) | AI 应用 UI 组件 |
 | [json-render](https://json-render.dev/) | Generative UI：按组件目录约束生成 JSON 并流式渲染 |
+| [A2UI](https://a2ui.org/) | Agent 驱动界面协议：Agent 下发声明式 UI，客户端用原生组件安全渲染（Web / 移动 / 桌面） |
 | [LangGraph](https://www.langchain.com/langgraph) | 有状态 Agent 工作流 |
+
+做 Agent 生成界面时，可装官方 Skill：`npx skills add a2ui-project/a2ui`（见 [A2UI](https://a2ui.org/)）。与 json-render 类似，都是约束式 Generative UI；A2UI 侧重跨信任边界的声明式消息与多端原生渲染。
 
 典型结构：
 
@@ -368,7 +382,7 @@ https://example.com/llms.txt
 
 - [VitePress](https://vitepress.dev/) · [Astro](https://astro.build/) · [Hugo](https://gohugo.io/)
 - [Vue](https://vuejs.org/) · [React](https://react.dev/) · [Next.js](https://nextjs.org/) · [Nuxt](https://nuxt.com/)
-- [Element Plus](https://element-plus.org/) · [Ant Design](https://ant.design/) · [shadcn/ui](https://ui.shadcn.com/) · [HeroUI](https://heroui.com/) · [coss ui](https://coss.com/ui) · [Kombai Gallery](https://kombai.com/gallery/web/) · [LearnUI](https://learnui.qiaomu.ai/)
+- [Element Plus](https://element-plus.org/) · [Ant Design](https://ant.design/) · [shadcn/ui](https://ui.shadcn.com/) · [HeroUI](https://heroui.com/) · [coss ui](https://coss.com/ui) · [daisyUI](https://daisyui.com/) · [daisyUI Skill](https://daisyui.com/docs/skill/) · [Kombai Gallery](https://kombai.com/gallery/web/) · [LearnUI](https://learnui.qiaomu.ai/) · [BoardUI](https://www.boardui.com/zh-hans) · [Libraries.dev](https://libraries.dev) · [beUI Pro](https://pro.beui.dev) · [Arc UI](https://uiarc.dev) · [Bencho](https://bencho.dev) · [affectUI](https://affectui.com) · [Kobra](https://kobra.systems) · [Watermelon UI](https://ui.watermelon.sh) · [UI Stacks](https://uistacks.dev/)
 - [Hono](https://hono.dev/) · [NestJS](https://nestjs.com/) · [Supabase](https://supabase.com/)
-- [assistant-ui](https://www.assistant-ui.com/) · [Vercel AI SDK](https://ai-sdk.dev/) · [json-render](https://json-render.dev/) · [LangGraph](https://www.langchain.com/langgraph)
+- [assistant-ui](https://www.assistant-ui.com/) · [Vercel AI SDK](https://ai-sdk.dev/) · [json-render](https://json-render.dev/) · [A2UI](https://a2ui.org/) · [LangGraph](https://www.langchain.com/langgraph)
 - [llms.txt](https://llmstxt.org/) · [开工准备](./prep.md)

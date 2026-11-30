@@ -33,6 +33,10 @@ ChatGPT 官方服务在国内通常无法直接打开，需要先准备可用的
 - ChatGPT 账号价格对比：[PriceAI · ChatGPT 普号](https://priceai.cc/products/chatgpt-free-account)（聚合各卡网有货报价）
 - 购买入口：[https://wzyp.cn/shop/AEUQ8PP3](https://wzyp.cn/shop/AEUQ8PP3)、[wafase.com](https://wafase.com/)
 
+### 3. 先免费用 GPT-6（Duck.ai）
+
+账号或网络还没搞定时，可先打开 [Duck.ai](https://duck.ai/)：DuckDuckGo 的私密 AI 聊天，免费用 GPT-6（及若干其他模型），一般无需注册。适合先体验模型能力；记忆、插件、Projects 等仍要回官方 ChatGPT。
+
 ## 二、ChatGPT 为什么值得长期使用？
 
 单点能力很多产品都能做到；值得长期用的，是它几件事叠在一起后的整体体验。

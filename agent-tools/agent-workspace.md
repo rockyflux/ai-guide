@@ -32,6 +32,7 @@ aside: false
 |[Lody](https://github.com/LodyAI/Lody/)|1.7k|团队共享 Coding Agent 工作区：ACP 接入 Claude Code / Codex / Kimi / OpenCode；本机 daemon 连机器，桌面/移动/Web/CLI 派活；共享会话、worktree 并行、diff/预览批注；Apache-2.0|[官网](https://lody.ai)|
 |[ProxyCast](https://github.com/aiclientproxy/proxycast)|1.5k|创作者向 Agent 工作台（写作/出图/改稿）；非纯 Coding IDE|[Zread](https://zread.ai/aiclientproxy/proxycast)|
 |[Any Code](https://github.com/anyme123/Any-code)|1.3k|多引擎 AI 代码助手 GUI：Claude Code / Codex / Gemini CLI 切换；成本追踪、MCP、Hooks|[Zread](https://zread.ai/anyme123/Any-code)|
+|[SuperHive](https://github.com/wangrongding/SuperHive)|0.8k|开源人与 AI Coding Agent 同房间协作：本机或云部署、浏览器访问；`@` 派活 / 主 Agent 分派；接入 Claude Code / Codex / Copilot / OpenCode / Gemini 等；桌面端+CLI，飞书/微信；权限留本机；AGPL-3.0|[文档](https://wangrongding.github.io/SuperHive/)|
 |[CLI-Manager](https://github.com/dark-hxx/CLI-Manager)|0.8k|跨平台 AI CLI 工作台（Tauri）：本地/SSH 终端、多项目与 Worktree、Claude Code/Codex 深度集成（Hook 通知、会话 Diff、用量看板）；cc-switch 项目级供应商切换；Telegram/飞书手机对话|[GitHub](https://github.com/dark-hxx/CLI-Manager)|
 |[diri](https://github.com/cristicretu/diri)|0.5k|多 Agent 并行工作区（Rust+GPUI）：Claude Code / Codex / Cursor / Gemini 等 22+ CLI 并排；独立 worktree、MCP 让 Agent 互相拉起；侧栏状态与 diff 审阅；会话进程独立于 App；本地或 SSH；macOS 正式，Linux beta|[官网](https://diri.sh)|
 |[OpenCow](https://github.com/OpenCowAI/opencow)|0.4k|任务驱动自治 Agent 平台：每任务一 Agent，并行交付；桌面端 + 本地 MCP|[GitHub](https://github.com/OpenCowAI/opencow)|

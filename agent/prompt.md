@@ -65,9 +65,11 @@ Prompt 通常只描述**本次对话**要达成的目标与约束，不适合承
 | 描述 | 链接 |
 | --- | --- |
 | Claude Code 提示词库（官方，可复制） | [https://code.claude.com/docs/zh-CN/prompt-library](https://code.claude.com/docs/zh-CN/prompt-library) |
+| Copybook（面向编码 Agent 的 prompts / rules / skills 资源库） | [https://copybook.page/](https://copybook.page/) |
 | Prompts.chat - 新建提示词 | [https://prompts.chat/prompts/new](https://prompts.chat/prompts/new) |
 | AI Gist - 本地提示词管理工具软件 | [https://getaigist.com/](https://getaigist.com/) |
 | 提示词优化器（评估与优化） | [https://n8n.keyi.ma/webhook/better-prompt](https://n8n.keyi.ma/webhook/better-prompt) |
+| Prompt Optimizer（开源提示词优化：一键优化 / 多模型 Arena / 变量模板 / 图文视频工作区；Web、桌面、Chrome、Docker、MCP；在线 [prompt.always200.com](https://prompt.always200.com)） | [https://github.com/linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer) |
 | GPTS 提示词集合 | [https://github.com/B3o/GPTS-Prompt-Collection](https://github.com/B3o/GPTS-Prompt-Collection) |
 | 精选提示词库 | [https://prmbr.com/](https://prmbr.com/) |
 | LangGPT - 提示词专家框架 | [https://github.com/langgptai/LangGPT](https://github.com/langgptai/LangGPT) |

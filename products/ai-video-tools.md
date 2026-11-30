@@ -37,6 +37,7 @@ aside: false
 | --- | --- | --- |
 | MoneyPrinterTurbo | 主题 / 关键词一键生成高清短视频（脚本、素材、字幕、配乐、成片） | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) |
 | OpenMontage | Agent 全流程视频制片（pipeline + 700+ 技能 / 知识文件） | [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) |
+| rea-video | Agent 逐镜逆向：判别实拍 / AI / 代码，给出复刻方案（VIDEO.md） | [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) |
 | article2media | Agent Skill：文章 / 视频（抖音、B 站、YouTube）→ 小红书图文、杂志长图、公众号排版、AI 配音口播短视频 | [threerocks/article2media](https://github.com/threerocks/article2media) |
 | manju-laoli-skill | Agent Skill：漫剧 / 短剧 AIGC 全流程（剧本 → 资产 → 分镜 → Seedance 投喂提示词） | [lixiaoxiao9888-create/manju-laoli-skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) |
 | video-talkcraft | Agent Skill：口播稿 + 配音 → Remotion 动效解说成片（字级同步、动效配方卡） | [Vincentwei1021/video-talkcraft](https://github.com/Vincentwei1021/video-talkcraft) |
@@ -45,6 +46,7 @@ aside: false
 | remotion-video-toolkit | Agent Skill：生成 16:9 MP4 教程视频 | [shreefentsar/remotion-video-toolkit](https://github.com/shreefentsar/remotion-video-toolkit) |
 | remotion-dev/skills | Remotion 官方 Skills：用代码创作视频内容 | [remotion-dev/skills](https://github.com/remotion-dev/skills) |
 | Motion | React / JS / Vue 动画库（原 Framer Motion），附 Agent Skill 与 MCP 文档检索 | [motiondivision/motion](https://github.com/motiondivision/motion) |
+| Open Artifact | Agent 产出可打开、可编辑的短动画等作品（本地优先、不挑 Agent；可导出 MP4） | [openartifact.net/zh](https://openartifact.net/zh/) |
 
 ## 选型建议
 
@@ -52,4 +54,4 @@ aside: false
 2. **图生视频 / 一致性**：Vidu、通义万相 — 适合产品展示、分镜延续与参考图驱动。
 3. **国际高质量 / 电影感**：Sora、Runway、Veo — 镜头语言与物理表现更强，通常需订阅或 API。
 4. **数字人 / 口播 / 知识视频 / 漫剧 / 短剧**：腾讯智影、闪剪（模板化口播）；VibeKnow（文档 / PPT / 网页转知识视频）；WorkRally（漫剧全流程）；火山短剧（企业级短剧全流程，Seedance）— 不等同于生成式文生视频。
-5. **开源自建 / 自动化**：MoneyPrinterTurbo（一键短视频流水线）、OpenMontage（Agent 制片）；图文 / 口播多平台分发看 article2media；漫剧 / 短剧投喂 Seedance 看 manju-laoli-skill；口播动效看 video-talkcraft，主题讲解 HTML→MP4 看 html-explainer / jacky-motion / Remotion Skills。
+5. **开源自建 / 自动化**：MoneyPrinterTurbo（一键短视频流水线）、OpenMontage（Agent 制片）；学结构再复刻看 rea-video（逐镜逆向 → VIDEO.md）；图文 / 口播多平台分发看 article2media；漫剧 / 短剧投喂 Seedance 看 manju-laoli-skill；口播动效看 video-talkcraft，主题讲解 HTML→MP4 看 html-explainer / jacky-motion / Remotion Skills；Agent 可编辑短动画作品看 Open Artifact。

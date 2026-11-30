@@ -133,6 +133,7 @@ npx skills add <仓库> [--skill <名称>]
 | [Waza](https://github.com/tw93/Waza) | 8 个可链式工程习惯（`/think`、`/ui`、`/check`、`/hunt`、`/write`、`/learn`、`/read`、`/health`）；比 Superpowers / gstack 更轻 | `npx skills add tw93/Waza -a claude-code codex cursor antigravity-cli -g -y` |
 | [Birdview](https://github.com/Qiuner/birdview) | 改代码前先出架构与约束地图（HTML 可打开） | `npx skills add Qiuner/birdview --skill birdview` |
 | [Answer me with HTML](https://github.com/QingYunA/answer-me-with-html) | 复杂问题用一页 HTML 回答（图、表、时间线）；亦可出 3b1b 风格讲解视频 | `npx skills add QingYunA/answer-me-with-html` |
+| [`eli5`](https://github.com/anthropics/claude-plugins-community/blob/main/eli5/skills/eli5/SKILL.md) | 像给五岁小孩讲：大图少字的 HTML 讲解（`/eli5 <话题>`）；来自 [claude-plugins-community](https://github.com/anthropics/claude-plugins-community/tree/main/eli5) | `npx skills add https://github.com/anthropics/claude-plugins-community --skill eli5` |
 | [diagram-design](https://github.com/cathrynlavery/diagram-design) | 架构 / 流程 / 时序等图（45 种），输出自包含 HTML + SVG | `npx skills add cathrynlavery/diagram-design` |
 | [Matt Pocock / skills](https://www.aihero.dev/skills) | 工程交付（`grill-with-docs`、`to-prd`、`to-issues`、`tdd`、`diagnose`） | `npx skills add mattpocock/skills` |
 | [HumanLayer Skills](https://github.com/humanlayer/skills) | 工程可视化与控制环（`show-me`、`visual-pr`、`design-control-loop` 等） | `npx skills add humanlayer/skills --skill show-me` |
@@ -260,6 +261,7 @@ npx skills add <仓库> [--skill <名称>]
 - [agent-skills.md](https://agent-skills.md) — 6000+ 高频技能
 - [Skills Directory](https://www.skillsdirectory.com) — Reddit 社区口碑向整理
 - [SkillsMP](https://skillsmp.com/zh) — 聚合 GitHub 开源技能，适合全网搜与溯源
+- [TokRepo](https://tokrepo.com/zh) — AI 资产注册中心：Skills / Prompt / MCP / 工作流；经 MCP 或 CLI 让 Agent 搜索、评估、安装与推送
 - [Agent Skills Me](https://agentskills.me) — 人工精选、小而精
 - [SkillStore](https://skillstore.io/zh-hans) — 中文友好，强调安全审查
 - [SkillHub（腾讯）](https://skillhub.cn/) — 按模型 / 场景筛选

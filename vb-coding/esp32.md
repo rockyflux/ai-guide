@@ -99,7 +99,7 @@ ESP32 的应用不必局限于传统的传感器实验。只要能把需求拆�
 
 这些项目有一个共同点：它们不是为了展示某个芯片能做什么，而是围绕具体的人和具体的需求，制作一件真正用得上的东西。
 
-## 四、两个值得关注的开源项目：AI Passport 与小智 ESP32
+## 四、三个值得关注的开源项目：AI Passport、小智 ESP32 与 HachimoDock
 
 如果想知道 AI 编程与 ESP32 结合后究竟能做到什么，建议直接看看已经有人做出来的开源项目。它们比单纯的 LED 点灯示例更能体现 AI 辅助硬件开发的方向。
 
@@ -156,17 +156,39 @@ AI Passport 是 FoloToy 开放出来的可穿戴 AI 硬件开发平台。它的�
 
 项目地址：[https://github.com/78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32)
 
-### 两个项目有什么区别？
+### 3. HachimoDock（哈基米机）：让桌面小屏跟随 AI Agent 工作
 
-| 对比 | FoloToy AI Passport | 小智 ESP32 |
-| --- | --- | --- |
-| 核心方向 | 可穿戴设备上的个性化应用开发 | AI 语音交互和设备控制 |
-| 主要体验 | 根据自己的想法开发设备应用 | 与 AI 语音聊天、控制设备 |
-| 开发方式 | 基于指定硬件、BSP 和项目开发指南扩展 | 基于 ESP-IDF 固件和多种开发板适配 |
-| AI 编程价值 | 借助 Agent 理解项目并开发新应用 | 借助 AI 修改固件、适配硬件和扩展功能 |
-| 适合的起点 | 想做一个属于自己的随身小设备 | 想先做出一个能对话的 AI 硬件 |
+项目地址：[ai-maker-lab/HachimoDock](https://github.com/ai-maker-lab/HachimoDock)
 
-这两个项目代表了两种不同的切入点：一个强调在现成硬件上创造自己的应用，另一个强调让 ESP32 设备拥有 AI 语音交互能力。它们都能帮助初学者从“看别人做”走向“自己动手改”。
+HachimoDock（哈基米机）是一台与电脑协作的桌面小伙伴：用宠物动画和任务气泡把 AI Agent 的工作状态变成看得见的反馈，也能用实体按键说出下一条需求，或切到游戏、计时器和信息组件。它由 **Windows / macOS 客户端** 和 **ESP32-P4 设备** 组成——设备负责显示、输入与音频，电脑端连接 Agent 和所需服务。
+
+它展示的方向很贴近日常 AI 编程场景：
+
+- **跟随 Agent 状态**：把思考、执行、等待、完成和错误状态显示在桌面小屏上，抬眼就能看到进度。
+- **多 Agent 适配**：当前可跟随 ChatGPT（Codex）、Claude、OpenClaw、MiMo Desktop / MiMoCode、WorkBuddy、DeepSeek Harness、Cursor 和 Devin 等。
+- **语音草稿与宠物对话**：按键录音后把想法追加到电脑上的 Agent 输入框，或在设备上与宠物连续对话。
+- **有线 / 无线协作**：USB 直连；WiFi6 板型还可经局域网连接电脑，或切换成蓝牙快捷键盘。
+- **可复刻硬件**：主控为 ESP32-P4，配套 2.8 英寸 MIPI-DSI 屏、按键、摇杆与麦克风；PCB、BOM 与装配教程见立创开源硬件平台。
+
+项目也强调用 AI 工具协助首次烧录：下载与板型匹配的完整烧录包后，把包内说明交给 ChatGPT、WorkBuddy 等，让它核对设备与固件是否匹配，再带你完成写入与校验。
+
+**它适合什么人？**
+
+已经在用 Claude Code、Cursor、WorkBuddy 等 Agent 编程，希望在显示器旁放一块“看得见 Agent 在干什么”的实体小屏，或想复刻一套 ESP32-P4 桌面硬件的人。
+
+项目地址：[https://github.com/ai-maker-lab/HachimoDock](https://github.com/ai-maker-lab/HachimoDock)
+
+### 三个项目有什么区别？
+
+| 对比 | FoloToy AI Passport | 小智 ESP32 | HachimoDock（哈基米机） |
+| --- | --- | --- | --- |
+| 核心方向 | 可穿戴设备上的个性化应用开发 | AI 语音交互和设备控制 | 桌面端跟随 AI Agent 工作状态 |
+| 主要体验 | 根据自己的想法开发设备应用 | 与 AI 语音聊天、控制设备 | 宠物动画显示任务进度，按键/语音协作编程 |
+| 开发方式 | 基于指定硬件、BSP 和项目开发指南扩展 | 基于 ESP-IDF 固件和多种开发板适配 | 桌面客户端 + ESP32-P4 固件，可复刻硬件 |
+| AI 编程价值 | 借助 Agent 理解项目并开发新应用 | 借助 AI 修改固件、适配硬件和扩展功能 | 把电脑上的 Agent 会话外化到实体小屏 |
+| 适合的起点 | 想做一个属于自己的随身小设备 | 想先做出一个能对话的 AI 硬件 | 想给日常 AI 编程加一块桌面状态伴侣 |
+
+这三个项目代表了不同的切入点：一个强调在现成硬件上创造自己的应用，一个强调让 ESP32 设备拥有 AI 语音交互能力，还有一个强调把电脑上的 Agent 工作流外化到桌面实体设备。它们都能帮助初学者从“看别人做”走向“自己动手改”。
 
 ## 五、AI 编程开发硬件，实际需要哪些工具？
 
@@ -186,7 +208,7 @@ AI 可以帮忙写代码，但仍然需要开发环境把代码编译成固件�
 - **Arduino + PlatformIO**：适合快速验证创意、连接常见传感器和制作原型。
 - **ESP-IDF**：适合需要更精细控制、复杂任务调度、音频处理或长期维护的项目。
 
-如果使用已有开源项目，例如 AI Passport 或小智 ESP32，应该优先遵循项目自身指定的开发环境和版本要求，不要为了统一工具而随意升级 SDK 或替换依赖。
+如果使用已有开源项目，例如 AI Passport、小智 ESP32 或 HachimoDock，应该优先遵循项目自身指定的开发环境和版本要求，不要为了统一工具而随意升级 SDK 或替换依赖。
 
 ## 六、AI 能帮你做很多事，但硬件开发仍有几个现实问题
 
@@ -244,4 +266,5 @@ AI 编程与 ESP32 的结合，真正有吸引力的地方，并不是让开发�
 - [PlatformIO](https://platformio.org/)
 - [FoloToy AI Passport](https://github.com/FoloToy/ai-passport)
 - [小智 ESP32（78/xiaozhi-esp32）](https://github.com/78/xiaozhi-esp32)
+- [HachimoDock（哈基米机）](https://github.com/ai-maker-lab/HachimoDock)
 - [ESP-Mosaico](https://mosaico.ai/zh-hans/guide)
