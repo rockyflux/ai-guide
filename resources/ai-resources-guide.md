@@ -32,6 +32,7 @@
 
 ## AI 编程工具站
 
+- [WorkBuddy 课程目录预览](https://resources.packscena.com/resources/codex-ca6eac505517/)（资料星球）— 展示 WorkBuddy 入门、任务管理和办公场景的部分文件名；目录免费浏览，夸克保存需登录，分享内容与访客保存尚未逐项核验。
 - [学习 Claude Code，拥抱 AI 编程](https://claudecode.tangshuang.net/) — Claude Code 学习站
 - [learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) — 从 0 到 1 构建 nano Claude Code-like agent
 - [claude-howto](https://github.com/luongnv89/claude-howto/tree/main/zh) — 用一个周末掌握 Claude Code
