@@ -154,6 +154,7 @@ npx skills add <仓库> [--skill <名称>]
 |-------|------|------|
 | [Agent Reach](https://github.com/Panniantong/Agent-Reach) | 读网能力层：网页 / YouTube 字幕 / GitHub / RSS / B 站 / 语义搜索等；部分平台需登录态。选型 + 安装 + 体检，读取走上游工具；`agent-reach doctor` 看当前后端 | 复制给 Agent：`帮我安装 Agent Reach：https://raw.githubusercontent.com/Panniantong/agent-reach/main/docs/install.md`（不要从 PyPI 装同名包） |
 | [ego-browser](https://lite.ego.app/document/zh/docs/windows/skills) | 经 [ego(lite)](https://lite.ego.app) 在隔离 Space 打开页面、读 Snapshot、驱动浏览器；可继承 Chrome 登录态；接 Claude Code / Codex / Cursor 等 | 先装 ego(lite)，或 `npx skills add citrolabs/ego-lite`；用法见 [Skills 文档](https://lite.ego.app/document/zh/docs/windows/skills) |
+| [YouTube Transcript](https://getyoutubetranscript.com/skills) | 取 YouTube 视频字幕（可带时间戳，支持视频已有的各种字幕语言），搜索 YouTube，查看频道与播放列表中的视频；用于总结、引用、分析视频内容。需 GetYouTubeTranscript API Key，按次计费 | `npx skills add tubeagentkit/youtube-transcript-skills --skill youtube-transcript` |
 
 > [!NOTE]
 > **边界**  
