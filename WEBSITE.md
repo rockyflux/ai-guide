@@ -34,7 +34,7 @@ npm run preview
 | 命令 | 作用 |
 |------|------|
 | `npm run assert:overrides` | 断言已安装的 `vite` / `esbuild` 与 `package.json` overrides 一致（含 `npm ls` 树遍历） |
-| `npm run check` | 章节覆盖、地址唯一性、正文链接与图片引用 |
+| `npm run check` | 导航与迁移链接回归、章节覆盖、地址唯一性、正文链接与图片引用 |
 | `npm run build` | 生成 `.vitepress/dist/` |
 | `npm run check:build` | 检查生成站点的每个页面、站内链接、锚点和资源 |
 | `npm run update:stars` | 用 `gh` 刷新 `agent-tools/` 表格 GitHub star，并按 star 降序重排（需已 `gh auth login`） |
@@ -71,7 +71,22 @@ npm run update:stars -- --dry-run
 - `.vitepress/theme/`：阅读界面。章节不依赖自定义组件，仍可直接在 GitHub 阅读。
 - `README.md`：关于本书；`AGENTS.md`：给 Agent / 贡献者的项目入口说明。
 
-章节文件使用内容 slug（对齐历史文件名），公开地址与文件名一致，例如 `programming/leaderboard.md` → `/programming/leaderboard.html`。侧栏标题读取正文 `#` 一级标题；排序与注册见 `.vitepress/book.mjs` 的 `parts` / `chapters` 数组。相对章节链接和目录链接由 Markdown 插件转换；正文中的 `{{input}}` 等模板示例会按字面显示。
+章节文件使用内容 slug，例如 `programming/leaderboard.md` 默认对应 `/programming/leaderboard.html`。侧栏标题读取正文 `#` 一级标题；排序与注册见 `.vitepress/book.mjs` 的 `parts` / `chapters` 数组。迁移或改名已发布章节时，用 `{ slug, route }` 显式保留历史公开地址，例如 `practice/claude-code.md` 登记为 `{ slug: "claude-code", route: "practice/best-practices" }`。新旧 Markdown 路径都可解析到保留的网址；编辑链接指向实际源文件，不创建重复页面。相对章节链接和目录链接由 Markdown 插件转换；正文中的 `{{input}}` 等模板示例会按字面显示。
+
+内容归属按以下职责判断，不为同一主题重复维护教程：
+
+| 目录 | 内容职责 |
+|------|----------|
+| `programming/` | AI 编程入门、模型与编程工具选型、套餐成本、环境准备与 WSL |
+| `agent-tools/` | 账号、安装、工作区、终端、浏览器、网关、记忆等 Agent 运行配套 |
+| `agent/` | Prompt / Rules / Skills / MCP 等机制，工作流、多 Agent 协作与交付实践 |
+| `practice/` | Cursor、Codex、Claude Code、Kiro 等 Coding Agent 的安装、配置与首次项目操作 |
+| `vb-coding/` | 按应用类型组织的 Vibe Coding 项目实战，以及部署与上线准备 |
+| `scenarios/` | 办公、设计、绘图等具体任务的操作实践 |
+| `resources/` | 学习路线、课程、社区与外部资料索引 |
+| `products/` | 产品对比、适用人群与选型建议；详细操作优先链接到工具篇或实战篇 |
+
+`hidden: true` 仅从侧栏和连续阅读顺序隐藏章节，页面仍会发布。ZCF、CC Switch 等补充页继续保留供正文引用；不要把隐藏状态当作删除或归档。Rules、Workflow 属于工程主线，保持可见。
 
 阅读位置和字号只保存在读者自己的浏览器，无需登录。搜索索引随站点构建，不依赖外部搜索服务。章节按打开时加载，关闭目录链接的自动预取。插图均为站内静态图片，打印功能导出当前章节；全书 PDF/EPUB 不在当前构建范围内。
 

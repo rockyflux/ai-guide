@@ -33,6 +33,7 @@
 ## AI 编程工具站
 
 - [WorkBuddy 课程目录预览](https://resources.packscena.com/resources/codex-ca6eac505517/)（资料星球）— 展示 WorkBuddy 入门、任务管理和办公场景的部分文件名；目录免费浏览，夸克保存需登录，分享内容与访客保存尚未逐项核验。
+- [paseo.sh](https://github.com/getpaseo/paseo) — Claude Code 相关在线能力与资源入口
 - [学习 Claude Code，拥抱 AI 编程](https://claudecode.tangshuang.net/) — Claude Code 学习站
 - [learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) — 从 0 到 1 构建 nano Claude Code-like agent
 - [claude-howto](https://github.com/luongnv89/claude-howto/tree/main/zh) — 用一个周末掌握 Claude Code
@@ -62,6 +63,7 @@
 
 - [Next Token｜词元之外](https://nexttoken.tv/) — 中文世界一手经验出发的 AI 视频播客：技术、产品、创业与创作；旗舰周播 Next Token Weekly
 - [向阳乔木](https://www.qiaomu.ai/) — AI 实践笔记、工具与开源项目、Next Token 播客与乔木 AI 资讯
+- [宝玉的分享](https://baoyu.io/) — AI 原生开发、Agent 工程与行业观察（博客 / 翻译）
 - [A姐分享（ahhhhfs）](https://www.ahhhhfs.com/) — AI 工具、开源项目与效率软件评测 / 导航
 - [大橘和朋友们的周刊](https://rrorangeandfriends.de/) — 技术与 AI 相关周刊 / 分享
 - [在 AI 时代，我是如何深入学习一个技术领域的](https://tw93.fun/2026-04-06/learn.html) — 「收集 → 筛选 → 大纲 → 写作 → AI 收紧 → 自读发布」把输入变成输出

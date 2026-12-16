@@ -30,13 +30,13 @@ npm run verify   # assert:overrides + check + build + check:build
 | 目录 | 篇章 |
 |------|------|
 | `preface` | 前言 |
-| `programming` | AI 编程篇 |
+| `programming` | AI 编程入门与选型篇 |
 | `agent-tools` | Agent 工具篇 |
 | `agent` | Agent 工程篇 |
-| `practice` | 编程实战篇 |
-| `vb-coding` | VB Coding 篇 |
+| `practice` | Coding Agent 上手实战篇 |
+| `vb-coding` | Vibe Coding 项目实战篇 |
 | `scenarios` | 场景实战篇 |
 | `resources` | 学习资源篇 |
 | `products` | 应用选型篇 |
 
-章节文件用内容 slug（如 `full-pipeline.md`），侧栏标题读正文 `#` 标题；排序与注册在 `.vitepress/book.mjs` 的 `parts` / `chapters` 数组。新增或调整后运行 `npm run check`。
+章节文件用内容 slug（如 `full-pipeline.md`），侧栏标题读正文 `#` 标题；排序与注册在 `.vitepress/book.mjs` 的 `parts` / `chapters` 数组。迁移或改名已发布章节时，用 `{ slug, route }` 保留原公开网址，不要直接改变旧 URL。新增或调整后运行 `npm run check`。

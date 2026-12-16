@@ -9,6 +9,8 @@ aside: false
 
 编码 Agent（Cursor / Claude Code / Codex）解决「写代码」；日常还要连库、登服务器、查日志。下面五款把 **AI 嵌进数据库客户端 / SSH 终端**，可按场景直接选。
 
+本文用于比较和选择开发配套软件，保留必要的接入示例；Agent 运行配套见 [终端与 CLI Agent](/agent-tools/terminal-cli.html)，工具接入机制见 [MCP](/agent/mcp.html)。
+
 | 工具 | 一句话 | 官网 |
 |------|--------|------|
 | **DBX** | ~20MB 开源数据库工作台，内置 AI + MCP，给 Agent 喂库结构 | [dbxio.com/cn](https://dbxio.com/cn) |

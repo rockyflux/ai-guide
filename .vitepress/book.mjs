@@ -6,27 +6,28 @@ export const root = fileURLToPath(new URL("../", import.meta.url));
 export const repository = "https://github.com/rockyflux/ai-guide";
 
 /**
- * chapters: content slugs (filename without .md).
+ * chapters: content slugs, or { slug, hidden?, route? }.
+ * route pins a published URL when a chapter is moved or renamed.
  * Array order = sidebar / reading order (source of truth).
  */
 export const parts = [
   {
     id: "programming",
     dir: "programming",
-    title: "AI 编程篇",
-    english: "AI Coding",
-    range: "总览 · 模型 · 工具 · 套餐 · 环境 · 协作",
-    description: "选模型与工具、买套餐与渠道、配环境、控成本，再定协作工作流。",
+    title: "AI 编程入门与选型篇",
+    english: "AI Coding Foundations",
+    range: "总览 · 模型 · 工具 · 套餐 · 成本 · 环境",
+    description: "选模型与编程工具、买套餐与渠道、控成本，再配好开发环境。",
     chapters: [
       "full-pipeline",
       "leaderboard",
-      "vb-code-tool",
+      { slug: "coding-tools", route: "programming/vb-code-tool" },
       "code-cli",
       "coding-plan",
       "api-relay-station",
       "ai-coding-save-money",
       "dev-start",
-      "ccg-workflow",
+      { slug: "wsl", route: "practice/wsl", hidden: true },
       "cleanup-uninstall",
       { slug: "zcf", hidden: true },
       { slug: "cc-switch", hidden: true },
@@ -55,45 +56,46 @@ export const parts = [
     dir: "agent",
     title: "Agent 工程篇",
     english: "Agent Engineering",
-    range: "Prompt · Rules · Skills · MCP · Hooks · Subagents",
+    range: "Prompt · Rules · Skills · MCP · Hooks · Subagents · 工作流",
     description:
-      "Prompt / Rules / Skills / MCP / Hooks / Subagents，让 AI 持续干活。",
+      "从 Prompt、Rules 与工具接入，到工作流、多 Agent 协作、测试与 Review，建立可复用的交付方法。",
     chapters: [
       "prompt",
-      { slug: "rules", hidden: true },
+      "rules",
       "skills",
       "mcp",
       { slug: "commands", hidden: true },
       "hooks",
       "subagents",
       { slug: "output-styles", hidden: true },
-      { slug: "workflow", hidden: true },
+      "workflow",
+      { slug: "ccg-workflow", route: "programming/ccg-workflow" },
+      { slug: "ai-dev-notes", route: "resources/ai-dev-notes" },
       { slug: "awesome-agent-skills", hidden: true },
     ],
   },
   {
     id: "practice",
     dir: "practice",
-    title: "编程实战篇",
-    english: "Coding Practice",
-    range: "Cursor · Codex · Claude Code · Kiro · WSL",
-    description: "Coding Agent 上手包与可复用 SOP，把「会用工具」变成「能交付代码」。",
+    title: "Coding Agent 上手实战篇",
+    english: "Coding Agent Quickstarts",
+    range: "Cursor · Codex · Claude Code · Kiro",
+    description: "按工具走通安装、配置和首次项目操作，快速上手 Coding Agent。",
     chapters: [
       "cursor",
       "codex",
-      "best-practices",
+      { slug: "claude-code", route: "practice/best-practices" },
       "kiro-practice",
-      "wsl",
     ],
   },
   {
     id: "vb-coding",
     dir: "vb-coding",
-    title: "VB Coding 篇",
-    english: "VB Coding",
-    range: "准备 · 浏览器插件 · 桌面 · 小程序 · 移动 · Web · 智能硬件",
+    title: "Vibe Coding 项目实战篇",
+    english: "Vibe Coding Projects",
+    range: "部署准备 · 浏览器插件 · 桌面 · 小程序 · 移动 · Web · 智能硬件",
     description:
-      "用 Vibe Coding 把想法落到浏览器插件、桌面端、小程序、移动 App、Web 与智能硬件。",
+      "按应用类型选择技术路线、准备部署资源，用 Vibe Coding 把想法落到可运行的项目。",
     chapters: [
       "prep",
       "browser-extension",
@@ -128,7 +130,7 @@ export const parts = [
     title: "学习资源篇",
     english: "Resources",
     range: "路线 · 开源 · 社区 · 教程 · 速查",
-    description: "系统学习路线、开源与社区资源、教程速查与日常实践笔记。",
+    description: "系统学习路线、课程、开源与社区资源，以及教程速查。",
     chapters: [
       "ai-learning-guide",
       "agent-engineer-roadmap",
@@ -136,7 +138,6 @@ export const parts = [
       "ai-resources-guide",
       "runoob-online-tutorials",
       "github-extensions",
-      "ai-dev-notes",
     ],
   },
   {
@@ -207,7 +208,11 @@ for (const part of parts) {
       files.filter((f) => f === `${slug}.md`),
       `slug ${slug} in ${part.dir}`,
     );
-    const chapter = page(`${part.dir}/${file}`, `${part.id}/${slug}`, {
+    const route =
+      typeof entry === "string"
+        ? `${part.id}/${slug}`
+        : entry.route || `${part.id}/${slug}`;
+    const chapter = page(`${part.dir}/${file}`, route, {
       slug,
       part: part.title,
       hidden,
@@ -285,7 +290,8 @@ export function resolveBookLink(url, source) {
         : path.posix.join(path.posix.dirname(source), decoded),
     )
     .replace(/\/$/, "");
-  const target = bySource.get(resolved) || directoryPages.get(resolved);
+  const target =
+    bySource.get(resolved) || byRoute.get(resolved) || directoryPages.get(resolved);
   if (target) return target.href + suffix;
   if (resolved.startsWith("assets/"))
     return "/" + resolved.split("/").map(encodeURIComponent).join("/") + suffix;

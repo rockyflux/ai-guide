@@ -87,6 +87,8 @@
 - [Kombai Gallery](https://kombai.com/gallery/web/)：免费 UI 灵感库，收录 20,000+ 网页与移动端界面示例，支持浏览和预览；选定参考后点 **Use in other agents**，即可把设计参考交给 Kombai 或其他编码代理（Cursor、Claude Code、Codex 等）。
 - [LearnUI](https://learnui.qiaomu.ai/)：UI 视觉词典。看到元素，学会它的真名，然后更精准地指挥 AI 编程。
 - [BoardUI](https://www.boardui.com/zh-hans)：React 设计系统（仪表盘 / Agent 界面组件与模板），可用 MCP 让编码代理浏览并安装源码。
+- [Layro](https://layro.dev/)：面向 Coding Agent 的 React 组件市场（MCP）；组件经审核、可在线预览，安装后源码落入仓库（兼容 shadcn CLI）。
+- [Ingot UI](https://ingotui.com/)：仪表盘 UI 套件（React + Figma + MCP）；多套设计系统，可让 Agent 按系统拼装整页，也支持复制 React / 粘贴 Figma。
 - [Libraries.dev](https://libraries.dev)：面向 next-gen UI 的动效库与模型（Beam、Orb 等），可复制提示词给 Cursor / Claude Code / Codex 一键接入。
 - [beUI Pro](https://pro.beui.dev)：React / React Native 动画区块、页面与模板，源码可装进项目后改写上线。
 - [Arc UI](https://uiarc.dev)：带动效的 React 组件与区块，兼容 shadcn CLI；文档可直接交给 AI 工具按页实现。
@@ -382,7 +384,7 @@ https://example.com/llms.txt
 
 - [VitePress](https://vitepress.dev/) · [Astro](https://astro.build/) · [Hugo](https://gohugo.io/)
 - [Vue](https://vuejs.org/) · [React](https://react.dev/) · [Next.js](https://nextjs.org/) · [Nuxt](https://nuxt.com/)
-- [Element Plus](https://element-plus.org/) · [Ant Design](https://ant.design/) · [shadcn/ui](https://ui.shadcn.com/) · [HeroUI](https://heroui.com/) · [coss ui](https://coss.com/ui) · [daisyUI](https://daisyui.com/) · [daisyUI Skill](https://daisyui.com/docs/skill/) · [Kombai Gallery](https://kombai.com/gallery/web/) · [LearnUI](https://learnui.qiaomu.ai/) · [BoardUI](https://www.boardui.com/zh-hans) · [Libraries.dev](https://libraries.dev) · [beUI Pro](https://pro.beui.dev) · [Arc UI](https://uiarc.dev) · [Bencho](https://bencho.dev) · [affectUI](https://affectui.com) · [Kobra](https://kobra.systems) · [Watermelon UI](https://ui.watermelon.sh) · [UI Stacks](https://uistacks.dev/)
+- [Element Plus](https://element-plus.org/) · [Ant Design](https://ant.design/) · [shadcn/ui](https://ui.shadcn.com/) · [HeroUI](https://heroui.com/) · [coss ui](https://coss.com/ui) · [daisyUI](https://daisyui.com/) · [daisyUI Skill](https://daisyui.com/docs/skill/) · [Kombai Gallery](https://kombai.com/gallery/web/) · [LearnUI](https://learnui.qiaomu.ai/) · [BoardUI](https://www.boardui.com/zh-hans) · [Layro](https://layro.dev/) · [Ingot UI](https://ingotui.com/) · [Libraries.dev](https://libraries.dev) · [beUI Pro](https://pro.beui.dev) · [Arc UI](https://uiarc.dev) · [Bencho](https://bencho.dev) · [affectUI](https://affectui.com) · [Kobra](https://kobra.systems) · [Watermelon UI](https://ui.watermelon.sh) · [UI Stacks](https://uistacks.dev/)
 - [Hono](https://hono.dev/) · [NestJS](https://nestjs.com/) · [Supabase](https://supabase.com/)
 - [assistant-ui](https://www.assistant-ui.com/) · [Vercel AI SDK](https://ai-sdk.dev/) · [json-render](https://json-render.dev/) · [A2UI](https://a2ui.org/) · [LangGraph](https://www.langchain.com/langgraph)
 - [llms.txt](https://llmstxt.org/) · [开工准备](./prep.md)

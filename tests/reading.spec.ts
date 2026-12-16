@@ -12,7 +12,7 @@ test("home, contents, stable deep links and source edit link", async ({
   await expect(page.locator(".contents-part")).toHaveCount(parts.length);
   await page
     .locator(".contents-part")
-    .filter({ hasText: "AI 编程篇" })
+    .filter({ hasText: "AI 编程入门与选型篇" })
     .getByRole("link", { name: /全流程总览/ })
     .first()
     .click();
@@ -106,3 +106,23 @@ test("desktop and dark reading previews", async ({ page }) => {
   await page.getByRole("switch", { name: "切换深色主题" }).click();
   await expect(page.locator("html")).toHaveClass(/dark/);
 });
+
+for (const [route, source, title, part, sidebarVisible = true] of [
+  ["programming/ccg-workflow.html", "agent/ccg-workflow.md", "多 Agent 协作工作流", "Agent 工程篇"],
+  ["resources/ai-dev-notes.html", "agent/ai-dev-notes.md", "Agent 日常开发实践", "Agent 工程篇"],
+  ["practice/wsl.html", "programming/wsl.md", "WSL 开发环境", "AI 编程入门与选型篇", false],
+  ["practice/best-practices.html", "practice/claude-code.md", "Claude Code 实战上手指南", "Coding Agent 上手实战篇"],
+  ["programming/vb-code-tool.html", "programming/coding-tools.md", "IDE 与编程工具", "AI 编程入门与选型篇"],
+]) {
+  test(`migrated chapter keeps deep link and edit source: ${route}`, async ({ page }) => {
+    const response = await page.goto(route);
+    expect(response?.status()).toBe(200);
+    await page.reload();
+    await expect(page.locator(".vp-doc h1")).toContainText(title);
+    await expect(page.getByRole("link", { name: "在 GitHub 上完善本页" }))
+      .toHaveAttribute("href", `https://github.com/rockyflux/ai-guide/edit/main/${source}`);
+    if (!sidebarVisible) return;
+    const group = page.locator(".VPSidebar .group").filter({ hasText: part });
+    await expect(group.locator(".is-active > .item > a")).toContainText(title);
+  });
+}

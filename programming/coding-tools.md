@@ -5,8 +5,10 @@ aside: false
 # IDE 与编程工具
 
 > **先读再比工具**：选型前务必先过这两本——
+>
 > 1. [《深入理解 AI Agent — 从原理到实践》](https://bojieli.github.io/ai-agent-book/astro/)（李博杰等）：Agent 循环、上下文、工具到 Coding Agent / 多 Agent，把「工具在干什么」想清楚。
 > 2. [《Learn Harness Engineering》](https://walkinglabs.github.io/learn-harness-engineering/zh/)：规则、边界、验证与跨会话交接，把 Codex / Claude Code 等真正跑稳。
+>
 > 原理 + 工程化 harness 都过一遍，再看下面的对照表会省很多弯路。
 
 > Agent ≈ LLM（推理大脑） + Skills（任务编排 / 提示词策略） + Tools（动作能力）
@@ -77,10 +79,10 @@ aside: false
 1. **闭源全家桶、少折腾**：Cursor / Devin / Copilot；要规格驱动看 Kiro；阿里云生态看 Qoder。
 2. **代理式深度改库**：Claude Code；要 OpenAI 生态优先 Codex（原生登录）；已有 Grok 订阅看 Grok Build。
 3. **开源 + 多模型 BYOK**：Cline / OpenCode / Kilo Code / Continue / Aider / Crush / Kode / Neovate。
-4. **终端优先、可扩展底座**：Pi（成品 CLI + 可嵌入 SDK）；要 IDE 能力增强用 oh-my-pi；DeepSeek 向用 Reasonix；要子 Agent harness 用 Deep Agents。
+4. **终端优先、可扩展底座**：Pi（成品 CLI + 可嵌入 SDK）；要 IDE 能力增强用 oh-my-pi；要子 Agent harness 用 Deep Agents。
 5. **多引擎 / 多 Agent 桌面编排**：要一窗切多 CLI 用 Desktop CC GUI；要隔离 worktree 并行跑用 Orca / Xum；终端内编排可看 Warp。
 6. **国内云厂商 / 企业私有化**：通义灵码、CodeBuddy、文心快码、Qoder、Tabnine、Amazon Q、IBM Bob。
 7. **垂直场景**：Android → Firebender；Snowflake 数据栈 → Cortex Code；开源模型优先 → Command Code；Kimi 订阅 → Kimi Code CLI。
 
 账号切换、CPA 路由、Skills 管理等**增强工具**不在本表展开，请到 [Agent 工具篇](/agent-tools/account-switch.html)。
-子智能体分工与并行写法见 [Subagents](/agent/subagents.html)。
+子智能体分工与并行写法见 [子智能体](/agent/subagents.html)。

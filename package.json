@@ -9,7 +9,7 @@
     "dev": "vitepress dev --host 127.0.0.1",
     "build": "vitepress build",
     "preview": "vitepress preview --host 127.0.0.1",
-    "check": "node scripts/check-book.mjs",
+    "check": "node --test tests/book.test.mjs && node scripts/check-book.mjs",
     "check:build": "node scripts/check-build.mjs",
     "assert:overrides": "node scripts/assert-overrides.mjs",
     "update:stars": "node scripts/update-stars.mjs",

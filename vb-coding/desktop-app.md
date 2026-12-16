@@ -4,16 +4,16 @@
 
 ## 选型一览
 
-| 方案                                                     | 语言        | UI                   | 跨平台                              | 适合谁                                     |                           |
-| ------------------------------------------------------ | --------- | -------------------- | -------------------------------- | --------------------------------------- | ------------------------- |
-| [MyGo](https://github.com/egoist/mygo)                 |           | 转到                   | WebView **或** 自绘原生               | Win / macOS / Linux（主张 `CGO_ENABLED=0`） | Go 小工具、要原生感 / 极小体积；接受 0.x |
-| [Wails 3](https://wails.io/)                           | 转到        | 系统 WebView + 任意前端    | 三端（mac/Linux 常要 cgo）             | Go 后端 + 已会 Vue/React                    |                           |
-| [Tauri](https://tauri.app/)                            | Rust      | 系统 WebView           | 桌面成熟；有移动端路线                      | 要跨平台、安全边界、长期插件生态                        |                           |
-| [GPUI Kit](https://gpui-kit.com/zh-CN/)                | Rust      | GPUI 原生自绘（非 WebView） | macOS / Windows / Linux（另有 WASM） | 全 Rust 桌面、信息密集型高性能 UI                   |                           |
-| [WPF](https://learn.microsoft.com/dotnet/desktop/wpf/) | C# / .NET | XAML 原生              | **仅 Windows**                    | 企业工具、复杂表单、系统级体验                         |                           |
-| [Textual](https://textual.textualize.io/)              | Python    | 终端 TUI（也可跑在浏览器）      | Win / macOS / Linux；可经 SSH 远程    | Python 工具、运维面板、CLI 增强交互                 |                           |
+| 方案 | 语言 | UI | 跨平台 | 适合谁 |
+| --- | --- | --- | --- | --- |
+| [MyGo](https://github.com/egoist/mygo) | Go | WebView **或** 自绘原生 | Win / macOS / Linux（主张 `CGO_ENABLED=0`） | Go 小工具、要原生感 / 极小体积；接受 0.x |
+| [Wails 3](https://wails.io/) | Go | 系统 WebView + 任意前端 | 三端（mac/Linux 常要 cgo） | Go 后端 + 已会 Vue/React |
+| [Tauri](https://tauri.app/) | Rust | 系统 WebView | 桌面成熟；有移动端路线 | 要跨平台、安全边界、长期插件生态 |
+| [GPUI Kit](https://gpui-kit.com/zh-CN/) | Rust | [GPUI](https://gpui.rs/) 原生自绘（非 WebView） | macOS / Windows / Linux（另有 WASM） | 全 Rust 桌面、信息密集型高性能 UI |
+| [WPF](https://learn.microsoft.com/dotnet/desktop/wpf/) | C# / .NET | XAML 原生 | **仅 Windows** | 企业工具、复杂表单、系统级体验 |
+| [Textual](https://textual.textualize.io/) | Python | 终端 TUI（也可跑在浏览器） | Win / macOS / Linux；可经 SSH 远程 | Python 工具、运维面板、CLI 增强交互 |
 
-**GPUI Kit vs Tauri**：GPUI Kit 用 Rust 写整个桌面界面；Tauri 用 Web 技术写界面，用 Rust 处理系统能力。
+**GPUI Kit vs Tauri**：GPUI Kit 基于 Zed 开源的 [GPUI](https://gpui.rs/)（[仓库](https://github.com/zed-industries/gpui)），用 Rust 写整个桌面界面；Tauri 用 Web 技术写界面，用 Rust 处理系统能力。要组件库用 GPUI Kit；只要框架本身可直接跟 GPUI 文档与示例起步。
 
 **Textual vs 传统桌面**：Textual 是 Python 快速应用框架，界面在终端（或浏览器）里跑，不是 Win32 / Cocoa 原生窗体；适合要精美 TUI、低资源、远程 SSH 的场景。
 
@@ -24,7 +24,7 @@
 | 安全 | 常规桌面 | 较开放 | Capabilities / Permissions | 常规桌面 + 原生进程 | Windows ACL / 发布方式 | 常规进程；远程靠 SSH |
 | Vibe Coding | Skill + 短反馈环 | Go+Web 熟 | 资料多，盯 Rust 编译 | 资料偏新，盯 GPUI / 组件 API | C#/XAML 训练数据多 | Python 资料多；盯 Textual CSS / Widget API |
 
-**怎么选**：只要 Windows → WPF。Go + Web 前端 → Wails 3（稳）或 MyGo Web（更轻、更新）。跨平台 + Web 前端 + 权限清单 → Tauri。全 Rust、不要 WebView → [GPUI Kit](https://gpui-kit.com/zh-CN/)。极致轻量 / 不想写前端 → MyGo 原生 UI。Python + 终端交互 / SSH 远程面板 → [Textual](https://textual.textualize.io/)。还要冲手机 → 优先评估 Tauri。
+**怎么选**：只要 Windows → WPF。Go + Web 前端 → Wails 3（稳）或 MyGo Web（更轻、更新）。跨平台 + Web 前端 + 权限清单 → Tauri。全 Rust、不要 WebView → [GPUI](https://gpui.rs/) + [GPUI Kit](https://gpui-kit.com/zh-CN/)。极致轻量 / 不想写前端 → MyGo 原生 UI。Python + 终端交互 / SSH 远程面板 → [Textual](https://textual.textualize.io/)。还要冲手机 → 优先评估 Tauri。
 
 MyGo 完整起点可看 [Awesome MyGo 模板](https://awesomemygo.dev/templates)；`mygo init` 只给最小骨架。
 
@@ -69,7 +69,7 @@ MyGo 完整起点可看 [Awesome MyGo 模板](https://awesomemygo.dev/templates)
 用 GPUI Kit 做桌面应用【产品名】。全 Rust（界面也用 Rust / GPUI，不要 WebView 前端）。
 功能：【3～5 条，如主窗口、表格/列表、设置、Dock 布局、主题】。
 
-要求：按 https://gpui-kit.com/zh-CN/ 与 https://github.com/longbridge/gpui-kit 当前文档初始化；组件优先用 gpui-kit / gpui-component，勿臆造 API；说明本机 Rust 工具链与三端构建；补 README 与最小验收；不要套用 Tauri / Electron 结构。
+要求：先读 https://gpui.rs/ 与 https://github.com/zed-industries/gpui（框架），再按 https://gpui-kit.com/zh-CN/ 与 https://github.com/longbridge/gpui-kit（组件）当前文档初始化；组件优先用 gpui-kit / gpui-component，勿臆造 API；说明本机 Rust 工具链与三端构建；补 README 与最小验收；不要套用 Tauri / Electron 结构。
 ```
 
 ### WPF

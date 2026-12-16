@@ -2,6 +2,7 @@ import { defineConfig, devices } from "@playwright/test";
 const base = process.env.SITE_BASE || "/ai-guide/";
 export default defineConfig({
   testDir: "./tests",
+  testMatch: "**/*.spec.ts",
   timeout: 60_000,
   expect: { timeout: 15_000 },
   fullyParallel: true,

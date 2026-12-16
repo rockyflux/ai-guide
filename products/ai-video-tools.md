@@ -25,6 +25,8 @@ aside: false
 | Pika | Pika | 轻量创意、特效与风格化短片 | [pika.art](https://pika.art) |
 | 腾讯智影 | 腾讯 | 数字人播报、模板化短视频剪辑 | [zenvideo.qq.com](https://zenvideo.qq.com) |
 | WorkRally | 腾讯 | 漫剧视频创作全流程（脚本 → 分镜 → 成片） | [workrally.qq.com](https://workrally.qq.com/) |
+| OiiOii | OiiOii | 专业视频创作 Agent（多 Agent 协作：剧本 → 分镜 → 剪辑成片） | [oiioii.tv/zh](https://www.oiioii.tv/zh) |
+| LibTV | LiblibAI | 专业视频创作（无限画布 + 节点工作流；人类画布 / Agent Skills 双入口） | [libtv.com](https://www.libtv.com/) |
 | 火山短剧 | 火山引擎 | AIGC 短剧一站式创作（剧本 → 资产设定 → 分镜 → 成片） | [volcengine.com/product/dramart](https://www.volcengine.com/product/dramart) |
 | VibeKnow | 石榴 AI | 文档 / PPT / 网页一键成知识视频（脚本、分镜、配音） | [vibeknow.com](https://vibeknow.com/) |
 | 闪剪 | 闪剪 | 数字人口播、图文转视频 | [shanjian.tv](https://shanjian.tv) |
@@ -47,11 +49,12 @@ aside: false
 | remotion-dev/skills | Remotion 官方 Skills：用代码创作视频内容 | [remotion-dev/skills](https://github.com/remotion-dev/skills) |
 | Motion | React / JS / Vue 动画库（原 Framer Motion），附 Agent Skill 与 MCP 文档检索 | [motiondivision/motion](https://github.com/motiondivision/motion) |
 | Open Artifact | Agent 产出可打开、可编辑的短动画等作品（本地优先、不挑 Agent；可导出 MP4） | [openartifact.net/zh](https://openartifact.net/zh/) |
+| VideoCaptioner | 开源 LLM 字幕助手：语音识别 → 智能断句 / 优化 → 翻译 → 视频合成（MIT） | [videocaptioner.cn](https://www.videocaptioner.cn/) |
 
 ## 选型建议
 
 1. **国内日常创作**：可灵、即梦、海螺 — 中文提示与短视频场景覆盖广，上手成本低。
 2. **图生视频 / 一致性**：Vidu、通义万相 — 适合产品展示、分镜延续与参考图驱动。
 3. **国际高质量 / 电影感**：Sora、Runway、Veo — 镜头语言与物理表现更强，通常需订阅或 API。
-4. **数字人 / 口播 / 知识视频 / 漫剧 / 短剧**：腾讯智影、闪剪（模板化口播）；VibeKnow（文档 / PPT / 网页转知识视频）；WorkRally（漫剧全流程）；火山短剧（企业级短剧全流程，Seedance）— 不等同于生成式文生视频。
-5. **开源自建 / 自动化**：MoneyPrinterTurbo（一键短视频流水线）、OpenMontage（Agent 制片）；学结构再复刻看 rea-video（逐镜逆向 → VIDEO.md）；图文 / 口播多平台分发看 article2media；漫剧 / 短剧投喂 Seedance 看 manju-laoli-skill；口播动效看 video-talkcraft，主题讲解 HTML→MP4 看 html-explainer / jacky-motion / Remotion Skills；Agent 可编辑短动画作品看 Open Artifact。
+4. **数字人 / 口播 / 知识视频 / 漫剧 / 短剧**：腾讯智影、闪剪（模板化口播）；VibeKnow（文档 / PPT / 网页转知识视频）；WorkRally（漫剧全流程）；OiiOii（专业视频 / 动画创作 Agent）；LibTV（无限画布 + Agent Skills，剧本 → 分镜 → 成片）；火山短剧（企业级短剧全流程，Seedance）— 不等同于生成式文生视频。
+5. **开源自建 / 自动化**：MoneyPrinterTurbo（一键短视频流水线）、OpenMontage（Agent 制片）；学结构再复刻看 rea-video（逐镜逆向 → VIDEO.md）；图文 / 口播多平台分发看 article2media；漫剧 / 短剧投喂 Seedance 看 manju-laoli-skill；口播动效看 video-talkcraft，主题讲解 HTML→MP4 看 html-explainer / jacky-motion / Remotion Skills；Agent 可编辑短动画作品看 Open Artifact；字幕识别 / 断句 / 翻译看 VideoCaptioner。

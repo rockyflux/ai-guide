@@ -137,6 +137,7 @@ npx skills add <仓库> [--skill <名称>]
 | [diagram-design](https://github.com/cathrynlavery/diagram-design) | 架构 / 流程 / 时序等图（45 种），输出自包含 HTML + SVG | `npx skills add cathrynlavery/diagram-design` |
 | [Matt Pocock / skills](https://www.aihero.dev/skills) | 工程交付（`grill-with-docs`、`to-prd`、`to-issues`、`tdd`、`diagnose`） | `npx skills add mattpocock/skills` |
 | [HumanLayer Skills](https://github.com/humanlayer/skills) | 工程可视化与控制环（`show-me`、`visual-pr`、`design-control-loop` 等） | `npx skills add humanlayer/skills --skill show-me` |
+| [Preflight](https://preflight.sh/docs/agent-skill/) | 上线前扫描与修复闭环（密钥 / 环境变量 / 依赖漏洞等）：读 `preflight.yml` → scan → 修 → 再扫确认；不靠 ignore 糊弄过关 | `npx skills add preflightsh/preflight --skill preflight` |
 
 **合集仓库**（一次装一批，再按需选 skill）：
 
@@ -216,6 +217,7 @@ npx skills add <仓库> [--skill <名称>]
 |-------|------|------|
 | [gzh-design-skill](https://github.com/isjiamu/gzh-design-skill) | Markdown → 可粘贴进公众号编辑器的 HTML（6 套主题 + 主题生成器） | `npx skills add https://github.com/isjiamu/gzh-design-skill` |
 | [Humanizer-zh](https://github.com/op7418/Humanizer-zh) | 中文润色：去空话、套话与 AI 痕迹，保留事实与作者声音 | `npx skills add https://github.com/op7418/Humanizer-zh.git` |
+| [Tech-Doc-Style-Chinese](https://github.com/Fenng/Tech-Doc-Style-Chinese) | 中文技术写作：技术文档 / 产品介绍 / API / 界面文案的撰写、改写与校对；统一术语与排版，去翻译腔；附零依赖文案检查与中文排版脚本 | `npx skills add https://github.com/Fenng/Tech-Doc-Style-Chinese` |
 | [baoyu-skills](https://github.com/jimliu/baoyu-skills) | 文配图 / 插画生成 | 见仓库说明 |
 
 ### PPT / 演示文稿
@@ -245,6 +247,7 @@ npx skills add <仓库> [--skill <名称>]
 - [Claude 官方 Skills 文档](https://code.claude.com/docs/zh-CN/skills) — 最权威的规范与功能说明
 - [Agent Skills（claudecn）](https://claudecn.com/docs/agent-skills/) — 中文解读与示例
 - [Agent Skills（agentskills.io）](https://agentskills.io/) — 社区导航，按场景浏览
+- [Preflight Agent Skill](https://preflight.sh/docs/agent-skill/) — 上线前扫描 Skill：装一次后让 Agent 跑 scan、修发现并复扫
 - [SkillsHunt](https://skillshunt.io/) — 标签与热度筛选
 - [YouMind Skills](https://youmind.com/zh-CN/skills) — 学习与创作向导航
 
@@ -262,6 +265,7 @@ npx skills add <仓库> [--skill <名称>]
 - [Skills Directory](https://www.skillsdirectory.com) — Reddit 社区口碑向整理
 - [SkillsMP](https://skillsmp.com/zh) — 聚合 GitHub 开源技能，适合全网搜与溯源
 - [TokRepo](https://tokrepo.com/zh) — AI 资产注册中心：Skills / Prompt / MCP / 工作流；经 MCP 或 CLI 让 Agent 搜索、评估、安装与推送
+- [Claude Code Templates（aitmpl）](https://www.aitmpl.com/) — Claude Code 组件目录（2000+）：Skills / Agents / Commands / Hooks / MCP / Settings / Mods；`npx claude-code-templates@latest` 安装，安装前可先读源文件
 - [Agent Skills Me](https://agentskills.me) — 人工精选、小而精
 - [SkillStore](https://skillstore.io/zh-hans) — 中文友好，强调安全审查
 - [SkillHub（腾讯）](https://skillhub.cn/) — 按模型 / 场景筛选

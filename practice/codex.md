@@ -1,21 +1,20 @@
 # Codex 实战上手指南
 
-
 ## Codex 实战上手指南（10～15 分钟）
 
 OpenAI **Codex** 是面向「读仓库、改代码、跑命令」的编码代理：有 **CLI（终端）**、**IDE 扩展**（VS Code / Cursor / Windsurf 等）、**桌面端** 与 **网页版**（[chatgpt.com/codex](https://chatgpt.com/codex)）多种形式，底层能力与开源仓库 [openai/codex](https://github.com/openai/codex) 一脉相承。
 
+账号与 ChatGPT 套餐先看 [ChatGPT 上手指南](/scenarios/chatgpt-guide.html)；订阅 / 中转 / Coding Plan 选型见 [Coding Plan 与渠道](/programming/coding-plan.html)；本机多供应商与网关优先 [magpie](https://github.com/yetone/magpie)（[官网](https://usemagpie.ai/zh/)）。
+
 ---
 
 ### 1. 安装：你更适合哪一种形态？
-
 
 | 形态            | 适合谁                         | 说明                                            |
 | ------------- | --------------------------- | --------------------------------------------- |
 | **Codex CLI** | 习惯终端、SSH 远程、要和任意编辑器组合       | 全局安装后在项目目录执行 `codex`，对仓库的读写与命令执行最直观。          |
 | **IDE 扩展**    | 日常主要在 VS Code / Cursor 里写代码 | 侧边栏对话、diff 审阅、与当前工作区绑定；扩展通常围绕 Codex CLI 能力封装。 |
 | **桌面 / Web**  | 不想配本地环境，或临时处理任务             | Web 入口见上；具体权益以当前 OpenAI 产品说明为准。               |
-
 
 **CLI 常见安装方式**（择一即可，以官方文档为准）：
 
@@ -57,9 +56,10 @@ Microsoft Store 版 Codex 升级后若 Fast Mode、中文界面、插件市场�
 
 ### 2. 登录、计费与 API
 
-- **ChatGPT 账号**：Plus / Pro / Team / Edu / Enterprise 等计划是否包含 Codex、额度如何计算，以 [OpenAI 官方定价与产品页](https://openai.com/) 为准。
+- **ChatGPT 账号**：Plus / Pro / Team / Edu / Enterprise 等计划是否包含 Codex、额度如何计算，以 [OpenAI 官方定价与产品页](https://openai.com/) 为准。注册、网络与套餐怎么选，见 [ChatGPT 上手指南](/scenarios/chatgpt-guide.html)。
 - **用量查询**：在 [Codex Usage](https://chatgpt.com/codex/settings/usage) 查看当前周期的使用情况与消耗进度。
-- **API Key**：部分场景可用 API 方式接入（适合已有 OpenAI API 预算、要做自动化或网关的团队）。
+- **API 密钥**：部分场景可用 API 方式接入（适合已有 OpenAI API 预算、要做自动化或网关的团队）。
+- **套餐 / 中转 / Coding Plan**：官方订阅、卡网、中转网关怎么比，见 [Coding Plan 与渠道](/programming/coding-plan.html)。
 - 海鲜市场：[https://search-sharp.com/?q=codex](https://search-sharp.com/?q=codex)
 
 如果你使用的是 **OpenAI 官方账号 / 官方 API**，而本机访问 OpenAI 需要代理出网，那么通常要先开启代理的 **TUN 模式**；否则即使本地能科学上网，Codex 也可能出现网络不通、登录失败或 API 无法调用的问题。
@@ -83,9 +83,9 @@ NO_PROXY="localhost,127.0.0.1"
 这组变量的含义很直接：
 
 - `HTTP_PROXY` / `HTTPS_PROXY`：让 Codex 相关请求走本地代理。
-- `NO_PROXY`：让本机回环地址直连，避免代理把本地服务也接管走。
+- `NO_PROXY`：让本机回环地址直连，避免代理把本地服务也接管走。  
 需要把 **Claude Code 与 Codex** 一起做「供应商 / 代理 / MCP」初始化时，可用站内介绍的零配置工具：[ZCF 零配置 Claude Code](/programming/zcf.html)。  
-更通用的 **Claude / Codex / Gemini CLI** 配置桌面端管理，见：[CC Switch](/programming/cc-switch.html)。
+多 Agent / 多供应商本机切换优先 **[magpie](https://github.com/yetone/magpie)**（[官网](https://usemagpie.ai/zh/)，可从 CC Switch 导入）；同类桌面端也可看 [CC Switch](/programming/cc-switch.html)。更多切换类工具见 [账号与供应商切换](/agent-tools/account-switch.html)。
 
 ---
 
@@ -102,8 +102,8 @@ NO_PROXY="localhost,127.0.0.1"
 **开启配置**：
 
 1. 编辑配置文件
-  - macOS / Linux：`~/.codex/config.toml`  
-  - Windows：`%USERPROFILE%\.codex\config.toml`
+   - macOS / Linux：`~/.codex/config.toml`  
+   - Windows：`%USERPROFILE%\.codex\config.toml`
 2. 添加功能开关：
 
 ```toml
@@ -119,7 +119,7 @@ remote_connections = true
 
 ### 4. 第一次进项目：建议做的事
 
-1. 确认本机已安装 **ripgrep（`rg`）** 且 `rg --version` 正常（见上文「安装」中的前置说明）；否则 CLI 可能无法可靠扫描仓库。
+1. 确认本机已安装 **ripgrep（**`rg`**）** 且 `rg --version` 正常（见上文「安装」中的前置说明）；否则 CLI 可能无法可靠扫描仓库。
 2. 在**仓库根目录**打开终端（或 IDE 内置终端），执行 `codex` 进入交互（具体子命令以 `codex --help` 为准）。
 3. 让 Codex **扫一遍项目结构**，生成或补全面向代理的说明文件（常见名称是 `AGENTS.md`，也可能配合仓库内 `.codex/` 下的约定；以你本机 Codex 版本提示为准）。
 4. 把 **如何构建、如何测试、分支约定、禁止自动执行的操作** 写清楚——和用 Cursor / Claude Code 一样，**边界写清楚 = 少翻车**。
@@ -131,12 +131,22 @@ remote_connections = true
 
 ### 5. Skills：放哪、怎么用
 
-Codex 支持 **Skills**（把可复用流程写成 Markdown 说明，供代理按需加载）。路径约定与生态在演进中：
+Codex 支持 **技能**（把可复用流程写成 Markdown 说明，供代理按需加载）。路径约定与生态在演进中：
 
 - 常见位置包括项目内 `.codex/skills/` 与用户级目录（如 `~/.codex/skills/`）。
 - 业界在推 `~/.agents/skills` 等统一目录，减少「每个工具一套文件夹」；细节见站内：[AI 智能体 · Skills](/agent/skills.html) 与 [Awesome Agent Skills](/agent/awesome-agent-skills.html)。
 
 **实操建议**：以官方 [Codex Skills](https://developers.openai.com/codex/skills) 为准；同一套 Skill 文档若可被多个工具读取，优先放在团队约定的**单一目录**并做好同步。
+
+#### 推荐插件：ego（浏览器自动化）
+
+需要 Codex 登录态下操作网页（点页面、读内容、截图）时，可装官方目录里的 **[ego](https://chatgpt.com/plugins/plugins_6aa92c214b288191babd06de14ce9e26)**：通过自带的 `ego-browser` Skill 控制本机 [ego(lite)](https://lite.ego.app/) 浏览器；Agent 在隔离 Space 里干活，不占你自己的标签页。
+
+1. 先装好 ego(lite) 并完成引导；再打开 [ego 插件页](https://chatgpt.com/plugins/plugins_6aa92c214b288191babd06de14ce9e26) 安装（或 Codex CLI 里 `/plugins` 搜 ego）。
+2. **新开会话**后，输入 `/ego` 或 `/ego-browser` 加载 Skill，再下发浏览器任务。
+3. 桌面端需允许本地命令（录屏示例常用 Full access）；Skill 应出现在 `~/.agents/skills/ego-browser/`。
+
+一步步说明见 [How to use ego(lite) with Codex](https://lite.ego.app/document/en/docs/codex)。
 
 ---
 
@@ -158,12 +168,14 @@ Codex 支持 **Skills**（把可复用流程写成 Markdown 说明，供代理�
 
 ### 8. 官方与参考链接
 
+- 站内相关：[ChatGPT 上手指南](/scenarios/chatgpt-guide.html) · [Coding Plan 与渠道](/programming/coding-plan.html) · [magpie](https://github.com/yetone/magpie)（[usemagpie.ai](https://usemagpie.ai/zh/)）
 - 开源仓库：[github.com/openai/codex](https://github.com/openai/codex)
 - 桌面端增强（社区）：[github.com/BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus)（Codex++）
 - 桌面端换肤（社区）：[github.com/Fei-Away/Codex-Dream-Skin](https://github.com/Fei-Away/Codex-Dream-Skin)（Codex Dream Skin）
 - Codex 伴侣（社区）：[github.com/borawong/AiMaMi](https://github.com/borawong/AiMaMi)（AiMaMi）
 - Windows 桌面端补丁恢复 Skill（社区）：[github.com/chen0416ccc-cpu/codex-windows-fast-patch-skill](https://github.com/chen0416ccc-cpu/codex-windows-fast-patch-skill)
 - Skills 文档：[developers.openai.com/codex/skills](https://developers.openai.com/codex/skills)
+- 浏览器自动化插件：[ego](https://chatgpt.com/plugins/plugins_6aa92c214b288191babd06de14ce9e26)（配合 [ego(lite) × Codex](https://lite.ego.app/document/en/docs/codex)）
 - ripgrep（`rg`）：[github.com/BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)
 - Codex CLI 起步（Help Center）：[OpenAI Codex CLI – Getting Started](https://help.openai.com/en/articles/11096431-openai-codex-cli-getting-started)
 

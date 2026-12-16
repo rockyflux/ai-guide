@@ -161,7 +161,7 @@ winget install JesseDuffield.lazygit
 **VS Code** 仍是主流编辑器，也是不少 AI 编程工具的常见宿主环境：Cursor 基于 VS Code 衍生；Claude Code 等则以终端 CLI 为主，并另有 VS Code 扩展。建议优先装好 VS Code（或 Cursor），再按需接 CLI / 扩展。
 
 - 官网：[code.visualstudio.com](https://code.visualstudio.com/)
-- 可选：JetBrains IDE、Vim/Neovim、[Zed](https://zed.dev/) | [Zed-ZH](https://github.com/x6nux-oss/zed-globalization) 等
+- 可选：JetBrains IDE、Vim/Neovim、[Zed](https://zed.dev/) | [Zed-ZH](https://github.com/x6nux-oss/zed-globalization)  [Winc](https://winc.si/zh-cn/) 等
 
 ### 2. Markdown
 

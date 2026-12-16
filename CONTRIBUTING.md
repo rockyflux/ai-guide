@@ -24,7 +24,8 @@ npm run dev
 
 - 篇章正文在 `preface/`、`programming/`、`agent-tools/`、`agent/`、`practice/`、`vb-coding/`、`scenarios/`、`resources/`、`products/`（Markdown，GitHub 可直接阅读；侧栏顺序以 `.vitepress/book.mjs` 为准）
 - 站专用页在 `website/`
-- 导航与稳定网址在 `.vitepress/book.mjs`
+- 导航与稳定网址在 `.vitepress/book.mjs`；迁移或改名已发布章节时用 `{ slug, route }` 保留原 URL，编辑链接会跟随实际文件位置
+- 内容归属按职责区分：选型与环境放 `programming/`，工程方法与交付实践放 `agent/`，单个 Coding Agent 上手放 `practice/`，按应用类型的项目实战放 `vb-coding/`；完整边界见 `WEBSITE.md` 的「内容与导航」
 - 插图优先放 `assets/images/`；部分存量章节仍用外链图床
 
 新增或调整章节后，请同步更新 `.vitepress/book.mjs`，并运行：

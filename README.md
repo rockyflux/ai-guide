@@ -4,7 +4,7 @@
 
 面向有经验开发者：选型 → Agent → 实战 → 交付
 
-AI 编程 → Agent 工具 → Agent 工程 → 编程实战 → VB Coding → 场景实战 → 学习资源 → 应用选型
+AI 编程入门与选型 → Agent 工具 → Agent 工程 → Coding Agent 上手实战 → Vibe Coding 项目实战 → 场景实战 → 学习资源 → 应用选型
 
 [![在线阅读](https://img.shields.io/static/v1?label=%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB&message=rockyflux.github.io%2Fai-guide&color=blue&style=for-the-badge)](https://rockyflux.github.io/ai-guide/)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
@@ -25,11 +25,11 @@ AI 编程 → Agent 工具 → Agent 工程 → 编程实战 → VB Coding → �
 
 | 主线 | 解决什么问题 |
 |------|----------------|
-| [AI 编程](https://rockyflux.github.io/ai-guide/programming/full-pipeline.html) | 全流程、模型评测、IDE / Coding Agent、套餐与渠道、省钱、环境、协作工作流 |
+| [AI 编程入门与选型](https://rockyflux.github.io/ai-guide/programming/full-pipeline.html) | 全流程、模型评测、IDE / Coding Agent、套餐与渠道、省钱、开发环境与 WSL |
 | [Agent 工具](https://rockyflux.github.io/ai-guide/agent-tools/account-switch.html) | 账号切换、安装脚本、多 Agent 工作区、终端、浏览器操控、路由网关、记忆检索 |
-| [Agent 工程](https://rockyflux.github.io/ai-guide/agent/prompt.html) | Prompt / Skills / MCP / Hooks / Subagents |
-| [编程实战](https://rockyflux.github.io/ai-guide/practice/cursor.html) | Coding Agent 上手包与 SOP（含 [WSL](https://rockyflux.github.io/ai-guide/practice/wsl.html)） |
-| [VB Coding](https://rockyflux.github.io/ai-guide/vb-coding/prep.html) | 开工准备，以及浏览器插件、桌面、小程序、移动 App、Web 与智能硬件 |
+| [Agent 工程](https://rockyflux.github.io/ai-guide/agent/prompt.html) | Prompt / Rules / Skills / MCP / Hooks / Subagents、工作流、多 Agent 协作与开发实践 |
+| [Coding Agent 上手实战](https://rockyflux.github.io/ai-guide/practice/cursor.html) | Cursor、Codex、Claude Code、Kiro 的安装、配置与首次项目操作 |
+| [Vibe Coding 项目实战](https://rockyflux.github.io/ai-guide/vb-coding/prep.html) | 部署与上线准备，以及浏览器插件、桌面、小程序、移动 App、Web 与智能硬件 |
 | [场景实战](https://rockyflux.github.io/ai-guide/scenarios/chatgpt-guide.html) | ChatGPT、桌面 Agent、办公 CLI、设计原型、绘图与设计到代码 |
 | [学习资源](https://rockyflux.github.io/ai-guide/resources/ai-learning-guide.html) | 系统学习、社区资源与教程速查 |
 | [应用选型](https://rockyflux.github.io/ai-guide/products/ai-product.html) | 产品导航，以及办公 Agent、对话、智能体、绘图视频与 OpenClaw 生态 |
@@ -43,7 +43,7 @@ AI 编程 → Agent 工具 → Agent 工程 → 编程实战 → VB Coding → �
 - [Coding Plan 与渠道](https://rockyflux.github.io/ai-guide/programming/coding-plan.html) · [API 中转站](https://rockyflux.github.io/ai-guide/programming/api-relay-station.html) — 套餐与接入
 - [省钱与 Token 治理](https://rockyflux.github.io/ai-guide/programming/ai-coding-save-money.html) — 免费额度、Token 与多端复用
 - [开发环境准备](https://rockyflux.github.io/ai-guide/programming/dev-start.html) — Node / Git / 终端底座
-- [多 Agent 协作工作流](https://rockyflux.github.io/ai-guide/programming/ccg-workflow.html) — 多 Agent / SDD / Skills 协作范式
+- [WSL 开发环境](https://rockyflux.github.io/ai-guide/practice/wsl.html) — Windows 下的 Linux 开发环境
 - [卸载与清理](https://rockyflux.github.io/ai-guide/programming/cleanup-uninstall.html) — 换工具时清干净
 
 ### 2. Agent 周边工具
@@ -55,17 +55,16 @@ AI 编程 → Agent 工具 → Agent 工程 → 编程实战 → VB Coding → �
 
 侧栏顺序：
 
-- [Prompt](https://rockyflux.github.io/ai-guide/agent/prompt.html) → [Agent Skills](https://rockyflux.github.io/ai-guide/agent/skills.html) → [MCP](https://rockyflux.github.io/ai-guide/agent/mcp.html) → [Hooks](https://rockyflux.github.io/ai-guide/agent/hooks.html) → [Subagents](https://rockyflux.github.io/ai-guide/agent/subagents.html)
+- [Prompt](https://rockyflux.github.io/ai-guide/agent/prompt.html) → [Rules](https://rockyflux.github.io/ai-guide/agent/rules.html) → [Agent Skills](https://rockyflux.github.io/ai-guide/agent/skills.html) → [MCP](https://rockyflux.github.io/ai-guide/agent/mcp.html) → [Hooks](https://rockyflux.github.io/ai-guide/agent/hooks.html) → [Subagents](https://rockyflux.github.io/ai-guide/agent/subagents.html)
+- [Agent Workflow](https://rockyflux.github.io/ai-guide/agent/workflow.html) → [多 Agent 协作工作流](https://rockyflux.github.io/ai-guide/programming/ccg-workflow.html) → [Agent 日常开发实践](https://rockyflux.github.io/ai-guide/resources/ai-dev-notes.html)，把阶段、工具编排、测试与 Review 串成闭环
 
-### 4. 编程实战：照着案例跑通 Coding Agent
+### 4. Coding Agent 上手实战：按工具跑通首次项目
 
-- [Cursor](https://rockyflux.github.io/ai-guide/practice/cursor.html) · [Codex](https://rockyflux.github.io/ai-guide/practice/codex.html) · [Kiro](https://rockyflux.github.io/ai-guide/practice/kiro-practice.html)
-- [WSL 开发环境](https://rockyflux.github.io/ai-guide/practice/wsl.html) — Windows 下的 Linux 开发环境
-- [Claude Code 实战上手](https://rockyflux.github.io/ai-guide/practice/best-practices.html)
+- [Cursor](https://rockyflux.github.io/ai-guide/practice/cursor.html) · [Codex](https://rockyflux.github.io/ai-guide/practice/codex.html) · [Claude Code](https://rockyflux.github.io/ai-guide/practice/best-practices.html) · [Kiro](https://rockyflux.github.io/ai-guide/practice/kiro-practice.html)
 
-### 5. VB Coding：按端把想法落地
+### 5. Vibe Coding 项目实战：按端把想法落地
 
-- [开工准备](https://rockyflux.github.io/ai-guide/vb-coding/prep.html)
+- [部署与上线准备](https://rockyflux.github.io/ai-guide/vb-coding/prep.html)
 - [浏览器插件](https://rockyflux.github.io/ai-guide/vb-coding/browser-extension.html) · [桌面应用](https://rockyflux.github.io/ai-guide/vb-coding/desktop-app.html) · [小程序](https://rockyflux.github.io/ai-guide/vb-coding/mini-program.html)
 - [移动 App](https://rockyflux.github.io/ai-guide/vb-coding/mobile-app.html) · [Web 应用](https://rockyflux.github.io/ai-guide/vb-coding/web-app.html) · [智能硬件（ESP32）](https://rockyflux.github.io/ai-guide/vb-coding/esp32.html)
 
@@ -83,7 +82,6 @@ AI 编程 → Agent 工具 → Agent 工程 → 编程实战 → VB Coding → �
 - [AI 社区与资讯导航](https://rockyflux.github.io/ai-guide/resources/ai-resources-guide.html) — 社区、编程工具站、资讯与周刊
 - [菜鸟教程 AI / 智能开发](https://rockyflux.github.io/ai-guide/resources/runoob-online-tutorials.html) — RUNOOB 中文 AI 教程速查
 - [GitHub 周边工具速查](https://rockyflux.github.io/ai-guide/resources/github-extensions.html) — 加速、仓库阅读与效率工具
-- [Agent 日常开发实践](https://rockyflux.github.io/ai-guide/resources/ai-dev-notes.html) — Skill / 工作流 / 端到端测试与 Review
 
 ### 8. 按场景选 AI 应用
 
@@ -102,10 +100,13 @@ AI 编程 → Agent 工具 → Agent 工程 → 编程实战 → VB Coding → �
 ```text
 ai-guide/
 ├── preface/ programming/ agent-tools/ agent/ practice/ vb-coding/ scenarios/ resources/ products/  # 篇章正文（顺序见 .vitepress/book.mjs）
-├── website/                     # 首页、目录、阅读指南
-├── .vitepress/                  # VitePress 配置与阅读主题
-├── assets/                      # 插图
-└── .github/workflows/pages.yml  # GitHub Pages
+├── website/                     # 首页、目录、阅读指南与专题
+├── .vitepress/                  # VitePress 配置、导航与阅读主题
+├── assets/images/               # 正文插图
+├── public/                      # 图标、社交分享图等站点静态资源
+├── scripts/                     # 内容 / 构建检查与维护脚本
+├── tests/                       # 导航回归与浏览器测试
+└── .github/workflows/           # 构建发布、依赖审计与外链巡检
 ```
 
 ## 本地开发

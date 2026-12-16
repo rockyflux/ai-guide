@@ -48,8 +48,8 @@ ChatGPT 官方服务在国内通常无法直接打开，需要先准备可用的
 ## 三、ChatGPT 套餐怎么选？多少钱？
 
 | 套餐 | 官方参考价 | 最低地区价 | 怎么选 |
-|---|---:|---:|---|
-| Free | 免费 | — | 先体验；偶尔聊几句够用 |
+| --- | ---: | ---: | --- |
+| 免费版 | 免费 | — | 先体验；偶尔聊几句够用 |
 | Go | $8/月 | ￥23.95（埃及） | 日常高频用，额度不够时优先升这一档 |
 | Plus | $20/月 | ￥104.20（菲律宾） | 每天重度用、要更强模型 / 生图 / Codex 等 |
 | Pro | $100/月起 | ￥587.98（埃及，100 刀档） | 专业重度；普通用户一般不用考虑 |
@@ -93,8 +93,22 @@ ChatGPT 官方服务在国内通常无法直接打开，需要先准备可用的
 | **GitHub** | 查仓库、Issue、PR，少切网页 | 写代码、跟开源 |
 | **Notion** 或 **Google Drive** | 直接读你的笔记 / 网盘文档 | 写材料、整理资料 |
 | **Canva** | 在对话里出海报、封面、社媒图 | 做图、运营素材 |
+| **ShipStatic** | 把对话里的 HTML 讲解页 / 小站点发成可分享链接 | 科普演示、给别人看结果 |
 
 官方应用商店里按名字搜就能装；装完在对话里 `@` 点名用。自定义远程 MCP 一般要先开 **Settings → Apps → Advanced → Developer mode**，再填服务端 URL（Desktop Commander 的是 `https://mcp.desktopcommander.app/mcp`）。
+
+### 推荐玩法：ShipStatic + 大图少字讲解页
+
+[ShipStatic](https://chatgpt.com/plugins/shipstatic) 把 ChatGPT 生成的静态 HTML 一键发布成可分享网址。免费、免注册；未认领链接大约保留 3 天，打开返回的 claim 链接可长期保留。
+
+1. 安装 [ShipStatic](https://chatgpt.com/plugins/shipstatic)。
+2. 新开对话，用 `@` 选中该插件，粘贴下面提示词（把「解答的问题」换成你的主题），让它生成 HTML 并发布：
+
+```text
+Chinese Explain like I’m someone who knows nothing about this topic, using a HTML artifact with big pictures and few words. Topic: 解答的问题
+```
+
+也可先让它出讲解页，确认后再说一句「publish this with ShipStatic」。说明见 [ShipStatic Agents](https://www.shipstatic.com/agents)。
 
 ## 六、再往下用这三样就够
 
@@ -110,7 +124,7 @@ ChatGPT 官方服务在国内通常无法直接打开，需要先准备可用的
 
 1. 能打开官网 → 注册 → 免费聊几天，确认提问方式习惯。
 2. **设置 → 个性化 → 记忆**打开；长期主题建 Projects。
-3. 装 Desktop Commander，再按需加 GitHub / Notion（或 Drive）。
+3. 装 Desktop Commander，再按需加 GitHub / Notion（或 Drive）/ ShipStatic。
 4. 额度不够再升 Go / Plus，别一上来买 Pro。
 
 ## 八、用 ChatGPT + AI 编程，从想法到产品落地
