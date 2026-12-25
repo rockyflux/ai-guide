@@ -26,7 +26,9 @@ aside: false
 |[PilotDeck](https://github.com/OpenBMB/PilotDeck)|5.1k|清华 THUNLP / OpenBMB 等开源任务向 Agent 生产力平台：WorkSpace 隔离文件/记忆/Skills；白盒可追溯记忆、智能路由省 token、Always-on 后台执行；Web/CLI/IM，原生 MCP；AGPL|[官网](https://pilotdeck.openbmb.cn)|
 |[codeg](https://github.com/xintaofei/codeg)|4.9k|聚合 Claude Code / Codex / Gemini CLI 等会话的工作台；桌面或自托管 Docker|[GitHub](https://github.com/xintaofei/codeg)|
 |[Desktop CC GUI](https://github.com/zhukunpenglinyutong/desktop-cc-gui)|4.7k|开源 VibeCoding 桌面端：Claude Code / Codex / OpenCode；终端、Git、看板、MCP/Skills、多 Agent 并行|[Zread](https://zread.ai/zhukunpenglinyutong/desktop-cc-gui)|
+|[CodexHost](https://github.com/BytePioneer-AI/codex-host)|4.4k|Codex 级多 Agent 桌面 GUI：聚合 Codex / Claude Code / Antigravity / Grok / Pi 等 20+；跨 Harness 委派、多 Agent 群聊、跨机器协作；独立桌面或增强官方 Codex Desktop，桌面/Web/手机同步；LGPL-3.0|[官网](https://chost.dev)|
 |[WebCodex](https://github.com/yyjeqhc/webcodex)|2.6k|让 ChatGPT / Claude 等云端 Agent 经 MCP 用本机真实开发环境：仓库、Git、编译/测试与工具链留在本地；Desktop/CLI/Server/Runner；可单机或自托管多机；Apache-2.0|[GitHub](https://github.com/yyjeqhc/webcodex)|
+|[Kettu](https://github.com/KettuAI/Kettu)|2.3k|开源多 Agent 桌面工作区（Electron）：Claude Code / Codex / OpenCode / Pi 等 40+ Agent 并排；并行会话与 worktree、Diff/终端/内置浏览器；浏览器/手机远程（E2E）；AGPL-3.0|[官网](https://www.kettu.sh)|
 |[LiveAgent](https://github.com/Stack-Cairn/LiveAgent)|2.3k|Local-first Agent 桌面端：多模型路由、子 Agent/worktree、MCP/Skills、可选 Gateway WebUI|[Zread](https://zread.ai/Stack-Cairn/LiveAgent)|
 |[Nezha](https://github.com/hanshuaikang/nezha)|1.9k|Agent-First 桌面 IDE：并行多 Claude Code / Codex；会话回放、轻量编辑器、Token 统计（约 7MB）|[Zread](https://zread.ai/hanshuaikang/nezha)|
 |[Lody](https://github.com/LodyAI/Lody/)|1.9k|团队共享 Coding Agent 工作区：ACP 接入 Claude Code / Codex / Kimi / OpenCode；本机 daemon 连机器，桌面/移动/Web/CLI 派活；共享会话、worktree 并行、diff/预览批注；Apache-2.0|[官网](https://lody.ai)|

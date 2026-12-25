@@ -75,6 +75,8 @@ ESP32 的应用不必局限于传统的传感器实验。只要能把需求拆�
 
 在小屏幕上显示时间、天气、日程、待办事项、新闻摘要或服务器状态。可以根据自己的工作习惯设计页面和交互，而不是迁就现成产品的功能。
 
+入门时不必一上来就做「带语音的 AI 伙伴」。例如 B 站上的 [40 元自制 WiFi 天气时钟 / ESP32 小电视](https://www.bilibili.com/video/BV1Yu4y1S71i/)，已经能说明：一块便宜的 ESP32、一块小屏、加联网天气，就能做出桌面上真正用得上的小摆件。后面再逐步加上日程、Agent 状态、语音对话和外壳，路径是连贯的。
+
 ### 2. 语音 AI 伙伴
 
 接入麦克风和扬声器，让设备能够听懂问题、回答问题，甚至拥有一个自定义角色。它可以是桌面陪伴设备、学习助手，也可以是家庭中的语音入口。
@@ -99,7 +101,7 @@ ESP32 的应用不必局限于传统的传感器实验。只要能把需求拆�
 
 这些项目有一个共同点：它们不是为了展示某个芯片能做什么，而是围绕具体的人和具体的需求，制作一件真正用得上的东西。
 
-## 四、三个值得关注的开源项目：AI Passport、小智 ESP32 与 HachimoDock
+## 四、五个值得关注的开源项目：从可穿戴、语音，到桌面额度与 Agent 伙伴
 
 如果想知道 AI 编程与 ESP32 结合后究竟能做到什么，建议直接看看已经有人做出来的开源项目。它们比单纯的 LED 点灯示例更能体现 AI 辅助硬件开发的方向。
 
@@ -178,19 +180,118 @@ HachimoDock（哈基米机）是一台与电脑协作的桌面小伙伴：用宠
 
 项目地址：[https://github.com/ai-maker-lab/HachimoDock](https://github.com/ai-maker-lab/HachimoDock)
 
-### 三个项目有什么区别？
+### 4. 希娜 Syna：微雪 RLCD 板上的桌面 AI 助手
 
-| 对比 | FoloToy AI Passport | 小智 ESP32 | HachimoDock（哈基米机） |
-| --- | --- | --- | --- |
-| 核心方向 | 可穿戴设备上的个性化应用开发 | AI 语音交互和设备控制 | 桌面端跟随 AI Agent 工作状态 |
-| 主要体验 | 根据自己的想法开发设备应用 | 与 AI 语音聊天、控制设备 | 宠物动画显示任务进度，按键/语音协作编程 |
-| 开发方式 | 基于指定硬件、BSP 和项目开发指南扩展 | 基于 ESP-IDF 固件和多种开发板适配 | 桌面客户端 + ESP32-P4 固件，可复刻硬件 |
-| AI 编程价值 | 借助 Agent 理解项目并开发新应用 | 借助 AI 修改固件、适配硬件和扩展功能 | 把电脑上的 Agent 会话外化到实体小屏 |
-| 适合的起点 | 想做一个属于自己的随身小设备 | 想先做出一个能对话的 AI 硬件 | 想给日常 AI 编程加一块桌面状态伴侣 |
+项目地址：[heimumumu/Waveshare_ESP32_RLCD](https://github.com/heimumumu/Waveshare_ESP32_RLCD)
 
-这三个项目代表了不同的切入点：一个强调在现成硬件上创造自己的应用，一个强调让 ESP32 设备拥有 AI 语音交互能力，还有一个强调把电脑上的 Agent 工作流外化到桌面实体设备。它们都能帮助初学者从“看别人做”走向“自己动手改”。
+希娜（Syna，作者黑沐）面向 [微雪 ESP32-S3-RLCD-4.2](https://docs.waveshare.net/ESP32-S3-RLCD-4.2/)：一块带 4.2 寸全反射屏、双麦、喇叭、温湿度传感器和电池管理的 AIoT 开发板。显示效果接近墨水屏，刷新比传统墨水屏更快，很适合长期放在桌面上当信息终端。
 
-## 五、AI 编程开发硬件，实际需要哪些工具？
+固件侧，希娜把「看得见电脑在干什么」和「能说话的小智语音」合在同一块板上：
+
+- **桌面信息**：显示电脑性能、Agent 状态与额度、音乐信息。
+- **电脑端 Reporter**：Windows / macOS 上报状态；局域网发现并绑定电脑。
+- **语音对话**：基于小智上游，配网后在 [xiaozhi.me](https://xiaozhi.me/) 控制台绑定设备、配置角色与音色。
+- **一体安装**：Windows 安装器支持仅装 Reporter、保留配置升级、首次安装等模式。
+
+硬件目标固定为 ESP32-S3-RLCD-4.2（16 MB Flash、8 MB PSRAM），不要刷到其他型号。作者在 B 站有开源说明：[AI 桌面伙伴开源｜微雪 ESP32-S3 RLCD 固件，希娜开源回](https://www.bilibili.com/video/BV1bdei6gEfm)。微雪文档也提供该板的小智 / AI 应用教程，可与希娜项目对照阅读。
+
+**它适合什么人？**
+
+想买一块「屏 + 麦 + 喇叭」已经集成好的开发板，尽快做出桌面 AI 助手；或希望在小智语音之外，再叠一层电脑 Agent / 性能状态显示的人。若你更偏向复刻 ESP32-P4 宠物形态，可看上一节的 HachimoDock；若你手头正好是微雪 RLCD 4.2，希娜是更直接的路径。
+
+项目地址：[https://github.com/heimumumu/Waveshare_ESP32_RLCD](https://github.com/heimumumu/Waveshare_ESP32_RLCD)
+
+### 5. QuotaFrame：AI 编码额度，抬眼即见
+
+项目主页：[quotaframe.com](https://quotaframe.com/) · 仓库：[eMUQI/QuotaFrame](https://github.com/eMUQI/QuotaFrame)
+
+QuotaFrame 把日常 AI 编程里最常看一眼的信息——**Codex / Claude 用量百分比与重置倒计时**——放到独立小屏上。电脑端 Bridge 从本机读取用量摘要，经加密蓝牙同步到设备；账号、Token、Cookie 留在电脑，小屏只收摘要，不做用量云服务。
+
+它和希娜、HachimoDock 同属「桌面小屏 + 电脑协作」，但焦点更窄、也更贴编码配额焦虑：少切一次浏览器或菜单栏，多一点专注。
+
+- **一眼总览**：Codex 与 Claude 同屏或分页；接近上限时百分比更醒目。
+- **时钟陪伴**：多数板型支持时钟屏保，并可叠一条用量细条。
+- **多板适配**：微雪 AMOLED 2.16、RLCD 4.2、ePaper 3.97，以及 M5Stack StickS3、乐鑫 [ESP-Mosaico](https://mosaico.ai/zh-hans/guide)、MindReset Read Pico 等（以官网当前列表为准）。
+- **上手路径**：网页选型号 → USB 刷固件 → 安装 Bridge → 蓝牙配对；用量来源依赖 [CodexBar](https://github.com/steipete/CodexBar)（Windows 侧为 Win-CodexBar）。
+- **交互**：菜单栏 / 托盘图标单击切时钟、滚动翻额度；部分板型支持触控、按键、拨轮或摇动唤醒。
+
+同一块微雪 RLCD 4.2，可以刷希娜走「语音 + Agent / 性能状态」，也可以刷 QuotaFrame 专盯额度——**不要混用不同固件对应的安装包，型号必须逐项核对**。
+
+**它适合什么人？**
+
+已经在用 Codex / Claude 写代码，希望桌面上常驻一块「额度仪表」；或手头已有官网支持列表里的某块屏，想先少接线、网页刷机就能用起来的人。
+
+项目主页：[https://quotaframe.com/](https://quotaframe.com/)
+
+### 五个项目有什么区别？
+
+| 对比 | FoloToy AI Passport | 小智 ESP32 | HachimoDock（哈基米机） | 希娜 Syna | QuotaFrame |
+| --- | --- | --- | --- | --- | --- |
+| 核心方向 | 可穿戴设备上的个性化应用开发 | AI 语音交互和设备控制 | 桌面端跟随 AI Agent 工作状态 | RLCD 桌面助手：状态屏 + 小智语音 | 桌面显示 Codex / Claude 编码额度 |
+| 主要体验 | 根据自己的想法开发设备应用 | 与 AI 语音聊天、控制设备 | 宠物动画显示任务进度，按键/语音协作编程 | 性能 / Agent / 音乐上屏，可语音问答 | 用量百分比、重置倒计时、时钟屏保 |
+| 开发方式 | 基于指定硬件、BSP 和项目开发指南扩展 | 基于 ESP-IDF 固件和多种开发板适配 | 桌面客户端 + ESP32-P4 固件，可复刻硬件 | 微雪 RLCD 固件 + Reporter 安装器 | 多板固件 + 本机 Bridge（蓝牙摘要） |
+| AI 编程价值 | 借助 Agent 理解项目并开发新应用 | 借助 AI 修改固件、适配硬件和扩展功能 | 把电脑上的 Agent 会话外化到实体小屏 | 在现成 AIoT 板上快速跑通桌面 AI 伙伴 | 把订阅用量从菜单栏搬到抬眼可见的小屏 |
+| 适合的起点 | 想做一个属于自己的随身小设备 | 想先做出一个能对话的 AI 硬件 | 想给日常 AI 编程加一块桌面状态伴侣 | 已有或准备买微雪 ESP32-S3-RLCD-4.2 | 想先解决「额度还剩多少」的桌面提醒 |
+
+这五个项目代表了不同的切入点：随身应用、语音终端、宠物形态 Agent 伴侣、「买板即用」的 RLCD 桌面助手，以及专盯编码额度的小屏。它们都能帮助初学者从“看别人做”走向“自己动手改”。
+
+## 五、一条可复刻的路径：微雪板 → 希娜固件 → MakerWorld 外壳
+
+如果希望「买到板、刷上固件、套上外壳」这条链路尽量短，可以把上面几个资源串成一条实践路径。它不是唯一正确的做法，但足够连贯，也适合用 AI 编程助手逐步跟做。
+
+### 1. 先建立直觉：桌面小屏能做什么
+
+先看 [40 元自制 WiFi 天气时钟 / ESP32 小电视](https://www.bilibili.com/video/BV1Yu4y1S71i/)。目标很朴素：联网、刷天气、当桌面摆件。这能帮你确认自己要的是「一直亮在桌上的信息入口」，而不是复杂机器人。之后若要加 AI，只是在同一类产品上叠能力。
+
+### 2. 选一块集成度更高的板：微雪 ESP32-S3-RLCD-4.2
+
+[微雪 ESP32-S3-RLCD-4.2 文档](https://docs.waveshare.net/ESP32-S3-RLCD-4.2/) 对应的是一块面向 AIoT 的成品板：ESP32-S3、4.2 寸全反射屏（300×400）、Wi-Fi / BLE、双麦与音频编解码、温湿度、RTC、Micro SD、18650 与充电管理，并预留扩展口。型号上还有不带盖板 / 带盖板（4.2B）、带电池 / 不带电池等选项；不带盖板的 V1 / V2 厚度略有差异，做外壳时要以实物尺寸为准。
+
+对普通人更友好的一点是：屏、麦、喇叭、电源管理已经在板上，少了很多「买模块再接线」的试错。文档支持 Arduino 与 ESP-IDF，也提供「复制为 Markdown / 发给 AI」入口，方便把规格书丢进 Cursor、Claude Code 等工具里一起改固件。
+
+注意：屏幕易碎，插 Type-C、装电池时不要以屏幕为受力点；装配轻拿轻放。这些细节和引脚图、尺寸图都以微雪 Wiki 为准。
+
+### 3. 刷开源固件：希娜 Syna，或改走 QuotaFrame
+
+同一块 RLCD 4.2，至少有两条成熟固件路线，按目标二选一（不要混刷）。
+
+**路线 A：希娜（语音 + 状态助手）**  
+按 [希娜仓库](https://github.com/heimumumu/Waveshare_ESP32_RLCD) 与 [开源说明视频](https://www.bilibili.com/video/BV1bdei6gEfm) 获取安装包、刷机并安装电脑端 Reporter：
+
+1. 确认板型是 ESP32-S3-RLCD-4.2（含 Flash / PSRAM 配置），首次安装会清数据，先备份再动手。
+2. 设备热点配网 → 在小智控制台绑定激活码 → 配置角色与音色。
+3. 电脑安装 Reporter，在开发板上选择要绑定的电脑，让性能、Agent、音乐信息上屏。
+
+卡壳时，把编译日志、报错截图和板型型号一起交给 AI。微雪侧的 [小智 AI 应用教程](https://docs.waveshare.net/ESP32-S3-RLCD-4.2/ESP32-AI-Tutorials/) 可作配网对照。
+
+**路线 B：QuotaFrame（编码额度小屏）**  
+若你更关心 Codex / Claude 还剩多少额度，可走 [QuotaFrame](https://quotaframe.com/)：在官网核对手上的完整型号 → 网页 USB 刷对应固件 → 安装 Bridge，并用 CodexBar 提供用量 → 蓝牙配对后看百分比与重置倒计时。电脑需保持 Bridge 运行才能持续更新；凭证留在本机，小屏只收摘要。
+
+### 4. 用 3D 打印补上「产品感」：MakerWorld 外壳
+
+固件让设备能回应，外壳让它能长期待在桌上。[MakerWorld](https://makerworld.com.cn/zh/)（拓竹模型社区）可以搜到大量 ESP32 / 墨水屏 / 桌面小屏外壳。希娜作者也把配套外壳开源在上面：可在站内搜索「黑沐」「Syna」或「ESP32-S3-RLCD」，例如双色偏轴侧架方案 [Waveshare ESP32-S3 RLCD Reflective Screen Dual Color Offset Axis Case｜Syna](https://makerworld.com.cn/zh/models/3296618-waveshare-esp32-s3-rlcd-reflective-screen-dual-col)。
+
+打印与装配时注意：
+
+- 按模型说明拆除原装背板 / 支架，但不要拆开屏幕与 PCB。
+- 螺丝规格（如 M2.5 与 M3）不要混用；电池尺寸尤其是加长保护板要实测。
+- V1 / V2 板厚不同，外壳若标注兼容版本，以模型与实物为准。
+
+没有 3D 打印机时，也可以先裸板或亚克力支架跑通软件，再委托打印或逛 MakerWorld 找更简单的壳。AI 同样能帮你改 OpenSCAD / 装配清单，但开孔与干涉仍要以实物试装为准。
+
+### 5. 这条路径在讲什么
+
+| 步骤 | 资源 | 得到什么 |
+| --- | --- | --- |
+| 建立直觉 | [BV1Yu4y1S71i](https://www.bilibili.com/video/BV1Yu4y1S71i/) 天气时钟小电视 | 确认「桌面信息摆件」方向 |
+| 选硬件 | [微雪 ESP32-S3-RLCD-4.2](https://docs.waveshare.net/ESP32-S3-RLCD-4.2/) | 屏 / 麦 / 喇叭 / 电源一体的开发板 |
+| 刷固件 | [希娜 Syna](https://github.com/heimumumu/Waveshare_ESP32_RLCD) 或 [QuotaFrame](https://quotaframe.com/) | 语音状态助手，或 Codex/Claude 额度小屏 |
+| 做外壳 | [MakerWorld](https://makerworld.com.cn/zh/) 搜黑沐 / Syna / 板型号 | 可长期摆放的成品形态 |
+| 继续改造 | AI 编程工具 + 微雪 Wiki / 项目源码 | 改界面、加传感器、换角色人设 |
+
+从「40 元小电视」到「带外壳的桌面 AI 伙伴」，中间差的不是玄学，而是一块更合适的板、一套可刷的固件，以及一层外壳与迭代。AI 编程负责降低中间每一段的实现成本。
+
+## 六、AI 编程开发硬件，实际需要哪些工具？
 
 AI 可以帮忙写代码，但仍然需要开发环境把代码编译成固件，再烧录到开发板中。常见工具包括：
 
@@ -208,9 +309,9 @@ AI 可以帮忙写代码，但仍然需要开发环境把代码编译成固件�
 - **Arduino + PlatformIO**：适合快速验证创意、连接常见传感器和制作原型。
 - **ESP-IDF**：适合需要更精细控制、复杂任务调度、音频处理或长期维护的项目。
 
-如果使用已有开源项目，例如 AI Passport、小智 ESP32 或 HachimoDock，应该优先遵循项目自身指定的开发环境和版本要求，不要为了统一工具而随意升级 SDK 或替换依赖。
+如果使用已有开源项目，例如 AI Passport、小智 ESP32、HachimoDock、希娜 Syna 或 QuotaFrame，应该优先遵循项目自身指定的开发环境和版本要求，不要为了统一工具而随意升级 SDK 或替换依赖。希娜固件基于 ESP-IDF 6.0.2；QuotaFrame 以官网网页刷机与 Bridge 为主；微雪 RLCD 板则同时提供 Arduino 与 ESP-IDF 示例，选哪条路以当前项目文档为准。
 
-## 六、AI 能帮你做很多事，但硬件开发仍有几个现实问题
+## 七、AI 能帮你做很多事，但硬件开发仍有几个现实问题
 
 AI 编程降低了开发门槛，却没有让硬件开发变成纯软件开发。以下问题仍然需要重视。
 
@@ -234,7 +335,7 @@ AI 可能使用错误的引脚、过时的 API、不兼容的库，或者生成�
 
 ESP32 的资源有限，不适合直接运行 ChatGPT 级别的大语言模型。更常见的架构是设备负责采集和执行，服务器负责业务处理，云端模型负责复杂理解和推理。
 
-## 七、从一个小需求开始：普通人的 ESP32 + AI 实践路线
+## 八、从一个小需求开始：普通人的 ESP32 + AI 实践路线
 
 不建议刚入门就做复杂机器人或完整智能家居。更有效的方式是选一个自己确实需要的小工具，按阶段完成。
 
@@ -247,9 +348,9 @@ ESP32 的资源有限，不适合直接运行 ChatGPT 级别的大语言模型�
 | 5. 增加 AI | 接入语音识别、大模型或 AI Agent | 能理解自然语言的设备 |
 | 6. 实机迭代 | 测试、记录问题、修改并重新烧录 | 更稳定、真正可用的个人设备 |
 
-一个很适合入门的项目是“桌面 AI 信息助手”：先显示时间和天气，再加入待办事项，最后增加语音提问和 AI 摘要。每一步都能独立完成，也能在过程中逐步学会硬件连接、固件开发和服务端通信。
+一个很适合入门的项目是“桌面 AI 信息助手”：先显示时间和天气，再加入待办事项，最后增加语音提问和 AI 摘要。每一步都能独立完成，也能在过程中逐步学会硬件连接、固件开发和服务端通信。若希望少接线、尽快看到完整形态，也可以直接走第五节的微雪 RLCD + 希娜（或 QuotaFrame）+ MakerWorld 路径，再按自己的需求改界面与人设。
 
-## 八、结语：每个人都可以尝试做一件属于自己的智能硬件
+## 九、结语：每个人都可以尝试做一件属于自己的智能硬件
 
 AI 编程与 ESP32 的结合，真正有吸引力的地方，并不是让开发者多写几段嵌入式代码，而是让更多人有机会把自己的想法做成真实的设备。
 
@@ -267,4 +368,13 @@ AI 编程与 ESP32 的结合，真正有吸引力的地方，并不是让开发�
 - [FoloToy AI Passport](https://github.com/FoloToy/ai-passport)
 - [小智 ESP32（78/xiaozhi-esp32）](https://github.com/78/xiaozhi-esp32)
 - [HachimoDock（哈基米机）](https://github.com/ai-maker-lab/HachimoDock)
+- [希娜 Syna（微雪 ESP32-S3 RLCD）](https://github.com/heimumumu/Waveshare_ESP32_RLCD)
+- [QuotaFrame（AI 编码额度小屏）](https://quotaframe.com/)
+- [QuotaFrame 仓库](https://github.com/eMUQI/QuotaFrame)
+- [微雪 ESP32-S3-RLCD-4.2 文档](https://docs.waveshare.net/ESP32-S3-RLCD-4.2/)
+- [微雪小智 AI 应用教程（含 RLCD-4.2）](https://docs.waveshare.net/ESP32-S3-RLCD-4.2/ESP32-AI-Tutorials/)
+- [MakerWorld（拓竹 3D 模型社区）](https://makerworld.com.cn/zh/)
+- [希娜配套外壳（MakerWorld）](https://makerworld.com.cn/zh/models/3296618-waveshare-esp32-s3-rlcd-reflective-screen-dual-col)
+- [B 站：希娜固件开源回](https://www.bilibili.com/video/BV1bdei6gEfm)
+- [B 站：40 元 WiFi 天气时钟 / ESP32 小电视](https://www.bilibili.com/video/BV1Yu4y1S71i/)
 - [ESP-Mosaico](https://mosaico.ai/zh-hans/guide)

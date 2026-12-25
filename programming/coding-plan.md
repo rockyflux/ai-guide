@@ -114,6 +114,9 @@
 |  | Pro | $20/月（年付约 $16.67） | 每月约 $60 云额度；更大模型与多模型并发 | 同上 |
 |  | Max | $100/月 | 每月约 $300 云额度；约 10 并发；优先新模型 | 同上 |
 | **OpenCode Go** | Go | $10/月，可按需充值 | 官方订阅，覆盖主流开源 Coding 模型 | https://opencode.ai/zh/go |
+| **OpenKodo** | Lite | $4.99/月 | 约 $60 额度；DeepSeek / GLM / Hunyuan；官价按量，兼容 OpenAI / Anthropic | https://openkodo.ai/ |
+|  | Go | $9.9/月 | 约 $120 额度；开源模型 + MiniMax M4 / Claude Haiku 5.5；可接 Codex / Claude Code / Cursor | 同上 |
+|  | Pro | $19.9/月 | 约 $250 额度；解锁 GPT / Claude 旗舰；更高并发与优先路由 | 同上 |
 | **Command Code** | Go | $1/月 | 约 $10 额度；偏开源模型入门 | https://commandcode.ai/zh/pricing |
 |  | GOAT | $10/月 | 约 $70–80 额度；开源模型重度用量 | 同上 |
 |  | Pro | $20/月 | 约 $80 额度；共享池含高级模型 | 同上 |
