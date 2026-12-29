@@ -154,6 +154,7 @@
 | **ModelTrace**           | 免费，浏览器本地   | 输出指纹验模型家族 / 版本，适合降智与路由验真                                  | https://xqy2006.github.io/ModelTrace/                                                                  |
 | **禾维 AI**                | 免费检测 / 榜单  | 中转实测排名、真假、价格与在线率；亦见 [hvoyai.com](https://www.hvoyai.com/) | https://hvoy.ai/                                                                                       |
 | **Folkbench**            | 免费查看 / 榜单  | 近 24h 可用率、首字延迟、价格与降智监控                                    | https://folkbench.com                                                                                  |
+| **中转查**                  | 免费查看 / 榜单  | 30 家 AI API 中转站 72h 可用率监测、三榜成绩与公开比价（区分资料与实测口径）                | https://zhongzhuancha.com/transit                                                                      |
 | **HLWY AI Checker**      | 开源工具       | LLM 指纹识别掺假与渠道一致性                                          | [hlwy-ai-checker](https://github.com/hanlinwenyuan/hlwy-ai-checker)                                    |
 | **APIs.you**             | 目录导航       | API / 中转目录聚合                                              | https://apis.you/catalog                                                                               |
 | **AI湾（中转站目录）**           | 目录导航       | 中转站收录，含延迟、可用率与评分                                          | https://aicove.net/directory                                                                           |
