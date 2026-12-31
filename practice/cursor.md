@@ -82,7 +82,17 @@ curl -fsSL -o .cursor/rules/karpathy-guidelines.mdc https://raw.githubuserconten
 
 装好后可在 Cursor **Settings → Rules** 确认 `karpathy-guidelines` 已出现。
 
-## 5. Cursor Skills 实战
+## 5. 推荐插件：pstack
+
+想少写 slop、用可验证流程并行推工程任务时，可装官方市场插件 **[pstack](https://github.com/cursor/plugins/tree/main/pstack)**（作者 [poteto](https://x.com/poteto)）：同一套日常在 Cursor 用的严谨工程技能，把 Agent 收成一支可并行的小队，主入口是 `/poteto-mode`。
+
+```text
+/add-plugin pstack
+```
+
+装好后先跑 `/setup-pstack` 选推理预算与模型；非琐事任务用 `/poteto-mode`（可先从 `/` 菜单选中再输入任务）。入门或选 skill 卡住可问 `/poteto-help`。
+
+## 6. Cursor Skills 实战
 
 用 Skills 把同一份内容交付为 PPT、公众号、动画、原型。Agent 模式下 `@` 引用源文件；未识别时说明「按 SKILL.md 执行」。更多规范见：[Agent Skills](/agent/skills.html)。
 

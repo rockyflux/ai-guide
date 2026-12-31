@@ -63,6 +63,7 @@
 | [Element Plus](https://element-plus.org/) | Vue 管理后台 |
 | [TDesign](https://tdesign.tencent.com/) | 企业后台、业务系统 |
 | [Ant Design](https://ant.design/) | React 企业级后台 |
+| [Semi Design](https://semi.design/zh-CN/) | React 企业级后台（抖音前端 / UED；主题定制、D2C、SSR） |
 | [shadcn/ui](https://ui.shadcn.com/) | React 定制化界面、SaaS |
 | [HeroUI](https://heroui.com/) | React / React Native 现代化界面；开源组件 + Pro 模板与 AI 工具 |
 | [coss ui](https://coss.com/ui) | React 无障碍组件（Base UI + Tailwind）；源码可拷进项目，面向开发者与 AI |
@@ -73,7 +74,7 @@
 推荐组合：
 
 - Vue 管理后台：Vue 3 + Vite + TypeScript + Element Plus。
-- React 管理后台：React + Vite + TypeScript + Ant Design。
+- React 管理后台：React + Vite + TypeScript + Ant Design 或 [Semi Design](https://semi.design/zh-CN/)。
 - React SaaS：Next.js + shadcn/ui、[HeroUI](https://heroui.com/) 或 [coss ui](https://coss.com/ui)。
 - React 现代化界面 / 跨端一致：Vite 或 Next.js + HeroUI（Web 与 React Native 可共用主题）。
 - 要可拷贝源码、偏 AI 友好的 React 组件：coss ui（Cal.com 同款体系）。
@@ -97,6 +98,7 @@
 - [Kobra](https://kobra.systems)：React 动效组件库（含 Generative UI、Agent 对话与表单控件等）。
 - [Watermelon UI](https://ui.watermelon.sh)：开源 React 组件、动效、区块、仪表盘与完整模板，带预览与文档。
 - [UI Stacks](https://uistacks.dev/)：面向 AI Agent 的 React 动效组件、区块与模板（聊天 / Agent / 仪表盘等），可用 shadcn CLI 安装，也可把提示词交给 Cursor / Claude Code / Codex。
+- [Kubai Icons](https://icons.kubai.design/zh/)：开源动态 SVG 图标库（分层 / 双色 / 线性，React / Vue 等多框架）；图标带悬停动效；可装配套 Skill，让 Agent 按同风格补画缺图标。
 
 ## 4. 全栈框架与后端
 
@@ -384,7 +386,7 @@ https://example.com/llms.txt
 
 - [VitePress](https://vitepress.dev/) · [Astro](https://astro.build/) · [Hugo](https://gohugo.io/)
 - [Vue](https://vuejs.org/) · [React](https://react.dev/) · [Next.js](https://nextjs.org/) · [Nuxt](https://nuxt.com/)
-- [Element Plus](https://element-plus.org/) · [Ant Design](https://ant.design/) · [shadcn/ui](https://ui.shadcn.com/) · [HeroUI](https://heroui.com/) · [coss ui](https://coss.com/ui) · [daisyUI](https://daisyui.com/) · [daisyUI Skill](https://daisyui.com/docs/skill/) · [Kombai Gallery](https://kombai.com/gallery/web/) · [LearnUI](https://learnui.qiaomu.ai/) · [BoardUI](https://www.boardui.com/zh-hans) · [Layro](https://layro.dev/) · [Ingot UI](https://ingotui.com/) · [Libraries.dev](https://libraries.dev) · [beUI Pro](https://pro.beui.dev) · [Arc UI](https://uiarc.dev) · [Bencho](https://bencho.dev) · [affectUI](https://affectui.com) · [Kobra](https://kobra.systems) · [Watermelon UI](https://ui.watermelon.sh) · [UI Stacks](https://uistacks.dev/)
+- [Element Plus](https://element-plus.org/) · [Ant Design](https://ant.design/) · [Semi Design](https://semi.design/zh-CN/) · [shadcn/ui](https://ui.shadcn.com/) · [HeroUI](https://heroui.com/) · [coss ui](https://coss.com/ui) · [daisyUI](https://daisyui.com/) · [daisyUI Skill](https://daisyui.com/docs/skill/) · [Kombai Gallery](https://kombai.com/gallery/web/) · [LearnUI](https://learnui.qiaomu.ai/) · [BoardUI](https://www.boardui.com/zh-hans) · [Layro](https://layro.dev/) · [Ingot UI](https://ingotui.com/) · [Libraries.dev](https://libraries.dev) · [beUI Pro](https://pro.beui.dev) · [Arc UI](https://uiarc.dev) · [Bencho](https://bencho.dev) · [affectUI](https://affectui.com) · [Kobra](https://kobra.systems) · [Watermelon UI](https://ui.watermelon.sh) · [UI Stacks](https://uistacks.dev/) · [Kubai Icons](https://icons.kubai.design/zh/)
 - [Hono](https://hono.dev/) · [NestJS](https://nestjs.com/) · [Supabase](https://supabase.com/)
 - [assistant-ui](https://www.assistant-ui.com/) · [Vercel AI SDK](https://ai-sdk.dev/) · [json-render](https://json-render.dev/) · [A2UI](https://a2ui.org/) · [LangGraph](https://www.langchain.com/langgraph)
 - [llms.txt](https://llmstxt.org/) · [开工准备](./prep.md)

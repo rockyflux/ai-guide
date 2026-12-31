@@ -1,15 +1,45 @@
 # 部署与上线准备
 
-想法要变成别人能打开的应用，通常还得准备：**托管 / 服务器**、**域名**，以及（面向国内正式上线时）**备案与合规**。
+想法要变成别人能打开的应用，通常还得准备：**代码托管**、**版本发布**、**托管 / 服务器**、**域名**，以及（面向国内正式上线时）**备案与合规**。
 
 ## 部署要准备什么
 
 | 资源 | 解决什么 | 典型形态 |
 |------|----------|----------|
+| **代码托管** | 放源码、协作、CI / 制品 | GitHub、CNB、GitLab、Gitee 等 |
+| **版本发布** | 规范升版、打 Tag、写 Changelog、发 Release | release-it、semantic-release、Changesets 等 |
 | **服务器 / 托管** | 放前端、后端、数据库、文件 | 静态托管、Serverless、容器 PaaS、云主机（VPS） |
 | **域名** | 稳定入口与 HTTPS | `.com` / `.cn` 等 |
 
-个人 Demo 可先用平台自带域名（如 `*.vercel.app`），确认要长期对外再买域名。
+个人 Demo 可先用平台自带域名（如 `*.vercel.app`），确认要长期对外再买域名。代码仓与 Release 可先搭好，和部署资源并行准备。
+
+## 代码托管
+
+代码托管解决的是**代码放在哪里**：远端仓库、协作、以及和 Actions / 构建流水线对接。额度与套餐常变，下单前以官网为准。
+
+| 平台 | 免费额度 | 访问地址 |
+|------|----------|----------|
+| GitHub | 无限公开及私有仓库；Actions 每月 2,000 分钟；Packages 500MB | [github.com](https://github.com/) |
+| CNB（腾讯云原生构建） | Git 仓库存储 100GiB；对象存储 100GiB；构建 CPU 每月 160 核时 | [cnb.cool](https://cnb.cool/) |
+| GitLab | 无限公开及私有仓库；免费版存储额度 10GiB；计算额度每月 400 分钟 | [gitlab.com](https://gitlab.com/) |
+| Gitee（码云） | 提供免费仓库，具体私有仓库及存储限制以当前套餐为准 | [gitee.com](https://gitee.com/) |
+| 阿里云 Codeup | 不限成员数、代码库数量；Git 总容量 20GiB，LFS 总容量 20GiB | [codeup.aliyun.com](https://codeup.aliyun.com/) |
+| Bitbucket | 无限公开及私有仓库；最多 5 名用户；每月 50 分钟构建额度 | [bitbucket.org](https://bitbucket.org/) |
+| Codeberg | 免费开源项目托管；Git 存储建议不超过 750MiB；不适合商业私有仓库 | [codeberg.org](https://codeberg.org/) |
+
+怎么选：开源 / 国际协作优先 GitHub；要国内构建与存储额度可看 CNB；已有 GitLab 流程继续用；国内协作可看 Gitee / 阿里云 Codeup；极小团队可看 Bitbucket；纯开源、非商业私有仓可看 Codeberg。
+
+## 版本发布工具
+
+代码托管解决「放哪」，Release 工具解决**如何规范地发布每一个版本**：升版本号、打 Tag、生成 Changelog、推 Release。
+
+| 工具 | 主要功能 | 适合场景 |
+|------|----------|----------|
+| [release-it](https://github.com/release-it/release-it) | 自动升级版本、打 Tag、生成日志、发布 Release | 通用项目 |
+| [semantic-release](https://github.com/semantic-release/semantic-release) | 根据提交记录自动计算版本号和发布 | 自动化发布 |
+| [JReleaser](https://jreleaser.org/) | Java 制品打包、校验、发布 | Java 项目 |
+| [git-cliff](https://git-cliff.org/) | 根据 Git 提交生成 Changelog | 更新日志 |
+| [Changesets](https://github.com/changesets/changesets) | 管理变更和版本发布 | Monorepo |
 
 ## 国内、香港、海外：怎么选
 
@@ -127,10 +157,11 @@ Vercel、Cloudflare、美欧免费 VPS 等一般免备案，适合原型、个�
 
 ## 开工建议
 
-1. **用户在哪**：大陆正式运营 → 国内机 + 备案；大陆要快、暂不备案 → 香港 CN2；只验证想法 / 海外用户 → 免费海外托管。
-2. **形态**：静态 / 带后端 / 小程序 / 要 SSH，再从表里挑组合，别一次开齐所有云。
-3. **域名**：默认域名够用就先迭代；备案与买域名可并行，别堵第一版。
-4. **钱**：绑卡或开主机立刻设预算告警；试用结束前关停。
-5. **合规**：备案站上线前过一遍内容与外链；免备案也不碰违法内容。
+1. **代码仓**：先选托管平台并建好仓库；要自动发版再配 release-it / Changesets 等，别等上线前才补 Tag 与 Changelog。
+2. **用户在哪**：大陆正式运营 → 国内机 + 备案；大陆要快、暂不备案 → 香港 CN2；只验证想法 / 海外用户 → 免费海外托管。
+3. **形态**：静态 / 带后端 / 小程序 / 要 SSH，再从表里挑组合，别一次开齐所有云。
+4. **域名**：默认域名够用就先迭代；备案与买域名可并行，别堵第一版。
+5. **钱**：绑卡或开主机立刻设预算告警；试用结束前关停。
+6. **合规**：备案站上线前过一遍内容与外链；免备案也不碰违法内容。
 
 下一章按形态动手：浏览器插件、桌面应用、小程序、移动 App、Web——部署资源可随时回查本章。

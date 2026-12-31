@@ -212,3 +212,4 @@ ChatGPT 普号 / Free 号注册门槛高，也可考虑第三方成品账号；�
 - 指纹浏览器： [ixBrowser](https://ixbrowser.com/zh)、 [adspower](https://www.adspower.net/download/)
 - 信用卡 / 支付： Bybit、Fiat24、Roogoo、[goofish](https://www.goofish.com/search?q=虚拟卡) 等
 - 短信接收： [HeroSMS](https://hero-sms.com/cn)、 [5SIM](https://5sim.net/zh)、 [国内免费接码平台推荐](https://topstip.com/nice-patchwork-platform/)
+- webdev：[koofr](https://app.koofr.net/)、 [jianguoyun](https://www.jianguoyun.com/)
